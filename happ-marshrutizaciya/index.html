@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Маршрутизация в Happ: как пустить часть сайтов без VPN — VPN Журнал</title>
+<meta name="description" content="Что такое маршрутизация (раздельное туннелирование) в Happ, зачем пускать российские сайты и банки напрямую, как настроить правила и что делать, если они не работают.">
+<link rel="canonical" href="https://vpn-zhurnal.com/happ-marshrutizaciya/">
+<meta name="theme-color" content="#f7f7f5">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Маршрутизация в Happ: как пустить часть сайтов без VPN">
+<meta property="og:description" content="Что такое маршрутизация (раздельное туннелирование) в Happ, зачем пускать российские сайты и банки напрямую, как настроить правила и что делать, если они не работают.">
+<meta property="og:url" content="https://vpn-zhurnal.com/happ-marshrutizaciya/">
+<meta property="og:locale" content="ru_RU">
+
+<link rel="alternate" type="application/rss+xml" title="VPN Журнал" href="/feed.xml">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top__in">
+    <a class="logo" href="/">впн·журнал<span>.</span></a>
+    <nav class="nav">
+      <a href="/stati/">Статьи</a>
+      <a href="/tema/">Темы</a>
+      <a href="/o-proekte/">О проекте</a>
+      <a class="nav__cta" href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_happ-marshrutizaciya">3 дня за 10 ₽</a>
+    </nav>
+  </div>
+</header>
+<main>
+
+
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Маршрутизация в Happ: как пустить часть сайтов без VPN","description":"Что такое маршрутизация (раздельное туннелирование) в Happ, зачем пускать российские сайты и банки напрямую, как настроить правила и что делать, если они не работают.","datePublished":"2026-12-15","dateModified":"2026-12-15","inLanguage":"ru","mainEntityOfPage":"https://vpn-zhurnal.com/happ-marshrutizaciya/","author":{"@type":"Organization","name":"VPN Журнал","url":"https://vpn-zhurnal.com"},"publisher":{"@type":"Organization","name":"VPN Журнал","url":"https://vpn-zhurnal.com"}}</script>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Зачем пускать часть сайтов без VPN?","acceptedAnswer":{"@type":"Answer","text":"Некоторые российские сервисы, например банки и госуслуги, могут не открываться с зарубежного IP. Маршрутизация пускает их напрямую, а остальное — через VPN."}},{"@type":"Question","name":"Где в Happ настройки маршрутизации?","acceptedAnswer":{"@type":"Answer","text":"В настройках приложения, в разделе маршрутизации или правил. Названия пунктов зависят от версии Happ; часть сервисов присылает готовые правила вместе с подпиской."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://vpn-zhurnal.com/"},{"@type":"ListItem","position":2,"name":"Happ: ключи, установка, ошибки","item":"https://vpn-zhurnal.com/tema/happ/"},{"@type":"ListItem","position":3,"name":"Маршрутизация в Happ: как пустить часть сайтов без VPN"}]}</script>
+<div class="wrap article-grid">
+  <article class="post">
+    <nav class="crumbs"><a href="/">Главная</a> / <a href="/tema/happ/">happ</a></nav>
+    <div class="tags"><a href="/tema/happ/">#happ</a></div>
+    <h1>Маршрутизация в Happ: как пустить часть сайтов без VPN</h1>
+    <div class="meta">15 декабря 2026 · 1 мин чтения</div>
+    
+    
+    <details class="toc" open><summary>Содержание</summary><ol><li><a href="#kak-eto-rabotaet">Как это работает</a></li><li><a href="#tipichnye-pravila">Типичные правила</a></li><li><a href="#kak-nastroit">Как настроить</a></li><li><a href="#esli-ne-rabotaet">Если не работает</a></li></ol></details>
+    
+    <div class="prose"><p>Маршрутизация в Happ (раздельное туннелирование) позволяет пустить часть трафика мимо VPN. Обычно так делают для российских сайтов, банков и госуслуг, которые не любят зарубежные IP-адреса, а всё остальное оставляют через VPN. Правила задаются в настройках Happ, а некоторые сервисы присылают готовые правила вместе с подпиской.</p>
+<blockquote>
+<p><strong>Коротко</strong></p>
+<ul>
+<li>Маршрутизация = какие сайты через VPN, какие напрямую.</li>
+<li>Удобно для банков и российских сервисов.</li>
+<li>Правила бывают готовыми от сервиса или ручными.</li>
+</ul>
+</blockquote>
+<h2 id="kak-eto-rabotaet">Как это работает</h2>
+<p>Happ смотрит, куда идёт запрос, и по правилам решает: отправить его через сервер VPN или напрямую. Правила могут быть по доменам, по IP-адресам или по странам.</p>
+<h2 id="tipichnye-pravila">Типичные правила</h2>
+<table>
+<thead>
+<tr>
+<th>Правило</th>
+<th>Что делает</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Российские домены напрямую</td>
+<td>Банки, госуслуги, маркетплейсы — без VPN</td>
+</tr>
+<tr>
+<td>Локальная сеть напрямую</td>
+<td>Роутер, принтер, NAS доступны как обычно</td>
+</tr>
+<tr>
+<td>Всё остальное через VPN</td>
+<td>Защищённое соединение для остального</td>
+</tr>
+<tr>
+<td>Реклама блокируется</td>
+<td>Если сервис добавляет такие списки</td>
+</tr>
+</tbody>
+</table>
+<h2 id="kak-nastroit">Как настроить</h2>
+<ol>
+<li>Откройте настройки Happ и найдите раздел маршрутизации (routing).</li>
+<li>Выберите готовый профиль, если он есть, или добавьте правило: домен или IP → «Напрямую».</li>
+<li>Сохраните и переподключитесь.</li>
+<li>Проверьте: нужный сайт открывается, а остальное идёт через VPN.</li>
+</ol>
+<h2 id="esli-ne-rabotaet">Если не работает</h2>
+<ul>
+<li>Переподключитесь после изменения правил.</li>
+<li>Проверьте написание домена.</li>
+<li>На компьютере используйте режим TUN — <a href="/happ-tun-rezhim/">что это</a>.</li>
+</ul>
+<p>Почему российские сайты не открываются с VPN — <a href="/vpn-rossijskie-sajty/">отдельная статья</a>. Подписка Mamba VPN для Happ — <a href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_happ-marshrutizaciya">3 дня за 10 ₽</a>.</p>
+</div>
+    
+    <section class="faq"><h2 id="voprosy">Частые вопросы</h2>
+      <details><summary>Зачем пускать часть сайтов без VPN?</summary><p>Некоторые российские сервисы, например банки и госуслуги, могут не открываться с зарубежного IP. Маршрутизация пускает их напрямую, а остальное — через VPN.</p></details><details><summary>Где в Happ настройки маршрутизации?</summary><p>В настройках приложения, в разделе маршрутизации или правил. Названия пунктов зависят от версии Happ; часть сервисов присылает готовые правила вместе с подпиской.</p></details>
+    </section>
+    
+    <aside class="promo">
+  <div class="promo__badge">выбор редакции</div>
+  <h2 class="promo__title">Mamba VPN: ключ для Happ за пару минут</h2>
+  <p>Подписка приходит в Telegram-боте @mamba_vpn_bot и добавляется в Happ одной ссылкой. VLESS Reality, 140+ серверов в 20+ странах, до 10 устройств на одну подписку.</p>
+  <ul class="promo__list">
+    <li>Пробный период — 3 дня за 10 ₽</li>
+    <li>Дальше 249 ₽ в месяц, можно отменить</li>
+    <li>Оплата: СБП, «Мир», USDT, Telegram Stars</li>
+  </ul>
+  <a class="btn btn--big" href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_happ-marshrutizaciya">Попробовать Mamba VPN — 3 дня за 10 ₽</a>
+</aside>
+
+    
+    
+    <section class="rel"><h2 class="rel__h">Читайте также</h2>
+      <div class="cards cards--2"><article class="card">
+  <div class="tags"><a href="/tema/happ/">#happ</a></div>
+  <h3><a href="/happ-klyuchi/">Ключи для Happ: где взять рабочий ключ и как его добавить</a></h3>
+  <p>Где взять рабочий ключ или подписку для Happ, чем ключ отличается от подписки, как добавить его на iPhone, Android и ПК и почему бесплатные ключи быстро перестают работать.</p>
+  <div class="meta">15 декабря 2026 · 3 мин</div>
+</article>
+<article class="card">
+  <div class="tags"><a href="/tema/happ/">#happ</a><a href="/tema/iphone/">#iphone</a></div>
+  <h3><a href="/happ-plus-klyuchi/">Ключи для Happ Plus: какие подходят и как их добавить</a></h3>
+  <p>Подходят ли обычные ключи и подписки к Happ Plus, где их взять и как добавить в приложение на iPhone. Разбираем частые ошибки при импорте.</p>
+  <div class="meta">15 декабря 2026 · 2 мин</div>
+</article>
+<article class="card">
+  <div class="tags"><a href="/tema/happ/">#happ</a><a href="/tema/besplatno/">#бесплатно</a></div>
+  <h3><a href="/happ-besplatnye-servery/">Бесплатные серверы для Happ: почему они перестают работать</a></h3>
+  <p>Где ищут бесплатные серверы и ключи для Happ, почему они живут несколько дней, чем они опасны и чем их заменить без больших затрат.</p>
+  <div class="meta">15 декабря 2026 · 2 мин</div>
+</article>
+<article class="card">
+  <div class="tags"><a href="/tema/happ/">#happ</a><a href="/tema/nachinayushim/">#для начинающих</a></div>
+  <h3><a href="/happ-konfigi/">Конфиги для Happ: форматы, импорт и где их взять</a></h3>
+  <p>Что такое конфиг для Happ, чем vless:// отличается от подписки и JSON, как импортировать конфиг из буфера, файла или QR-кода.</p>
+  <div class="meta">15 декабря 2026 · 2 мин</div>
+</article>
+</div>
+    </section>
+    
+  </article>
+  <aside class="side">
+    <div class="side__box">
+      <div class="side__k">Пробный период</div>
+      <div class="side__v">3 дня за 10 ₽</div>
+      <p>Mamba VPN: ключ для Happ приходит в Telegram-боте @mamba_vpn_bot.</p>
+      <a class="btn" href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_happ-marshrutizaciya">3 дня за 10 ₽</a>
+    </div>
+  </aside>
+</div>
+
+</main>
+<footer class="foot">
+  <div class="wrap foot__in">
+    <div>
+      <a class="logo logo--sm" href="/">впн·журнал<span>.</span></a>
+      <p>VPN, Happ и Telegram-боты простыми словами.</p>
+      <p class="muted">Сайт сотрудничает с Mamba VPN, ссылки на Mamba VPN партнёрские. Сайт не является официальным сайтом Happ, Telegram или других упомянутых сервисов. Используйте VPN в соответствии с законодательством вашей страны.</p>
+    </div>
+    <nav class="foot__nav">
+      <a href="/stati/">Все статьи</a>
+      <a href="/tema/">Темы</a>
+      <a href="/o-proekte/">О проекте</a>
+      <a href="/feed.xml">RSS</a>
+    </nav>
+  </div>
+  <div class="wrap foot__copy">© 2026 VPN Журнал</div>
+</footer>
+</body>
+</html>

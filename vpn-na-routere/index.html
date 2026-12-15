@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VPN на роутере: когда нужен и как настроить — VPN Журнал</title>
+<meta name="description" content="Зачем ставить VPN на роутер, какие роутеры поддерживают VLESS, как защитить сразу все устройства дома, включая телевизоры Samsung и LG и игровые приставки.">
+<link rel="canonical" href="https://vpn-zhurnal.com/vpn-na-routere/">
+<meta name="theme-color" content="#f7f7f5">
+<meta property="og:type" content="article">
+<meta property="og:title" content="VPN на роутере: когда нужен и как настроить">
+<meta property="og:description" content="Зачем ставить VPN на роутер, какие роутеры поддерживают VLESS, как защитить сразу все устройства дома, включая телевизоры Samsung и LG и игровые приставки.">
+<meta property="og:url" content="https://vpn-zhurnal.com/vpn-na-routere/">
+<meta property="og:locale" content="ru_RU">
+
+<link rel="alternate" type="application/rss+xml" title="VPN Журнал" href="/feed.xml">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top__in">
+    <a class="logo" href="/">впн·журнал<span>.</span></a>
+    <nav class="nav">
+      <a href="/stati/">Статьи</a>
+      <a href="/tema/">Темы</a>
+      <a href="/o-proekte/">О проекте</a>
+      <a class="nav__cta" href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_vpn-na-routere">3 дня за 10 ₽</a>
+    </nav>
+  </div>
+</header>
+<main>
+
+
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"VPN на роутере: когда нужен и как настроить","description":"Зачем ставить VPN на роутер, какие роутеры поддерживают VLESS, как защитить сразу все устройства дома, включая телевизоры Samsung и LG и игровые приставки.","datePublished":"2026-12-15","dateModified":"2026-12-15","inLanguage":"ru","mainEntityOfPage":"https://vpn-zhurnal.com/vpn-na-routere/","author":{"@type":"Organization","name":"VPN Журнал","url":"https://vpn-zhurnal.com"},"publisher":{"@type":"Organization","name":"VPN Журнал","url":"https://vpn-zhurnal.com"}}</script>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Любой ли роутер подходит?","acceptedAnswer":{"@type":"Answer","text":"Нет. Нужен роутер, на который можно поставить клиент VLESS: обычно с прошивкой OpenWrt или Keenetic с соответствующими компонентами."}},{"@type":"Question","name":"Замедлит ли VPN домашний интернет?","acceptedAnswer":{"@type":"Answer","text":"Зависит от мощности роутера: шифрование нагружает процессор. Слабые роутеры могут снизить скорость."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://vpn-zhurnal.com/"},{"@type":"ListItem","position":2,"name":"VPN для начинающих","item":"https://vpn-zhurnal.com/tema/nachinayushim/"},{"@type":"ListItem","position":3,"name":"VPN на роутере: когда нужен и как настроить"}]}</script>
+<div class="wrap article-grid">
+  <article class="post">
+    <nav class="crumbs"><a href="/">Главная</a> / <a href="/tema/nachinayushim/">для начинающих</a></nav>
+    <div class="tags"><a href="/tema/nachinayushim/">#для начинающих</a></div>
+    <h1>VPN на роутере: когда нужен и как настроить</h1>
+    <div class="meta">15 декабря 2026 · 1 мин чтения</div>
+    
+    
+    <details class="toc" open><summary>Содержание</summary><ol><li><a href="#kogda-vpn-na-routere-nuzhen">Когда VPN на роутере нужен</a></li><li><a href="#kakie-routery-podhodyat">Какие роутеры подходят</a></li><li><a href="#obschij-poryadok">Общий порядок</a></li><li><a href="#alternativa">Альтернатива</a></li></ol></details>
+    
+    <div class="prose"><p>VPN на роутере защищает сразу все устройства в доме, в том числе те, на которые клиент не поставить: телевизоры Samsung и LG, игровые приставки, умные колонки. Для протокола VLESS нужен роутер с прошивкой OpenWrt или модель с поддержкой нужных компонентов. Настройка сложнее, чем на телефоне, но делается один раз.</p>
+<blockquote>
+<p><strong>Коротко</strong></p>
+<ul>
+<li>Защищает все устройства сети.</li>
+<li>Нужен роутер с OpenWrt или поддержкой Xray/VLESS.</li>
+<li>Слабый роутер может снизить скорость.</li>
+</ul>
+</blockquote>
+<h2 id="kogda-vpn-na-routere-nuzhen">Когда VPN на роутере нужен</h2>
+<ul>
+<li>Есть телевизор Samsung или LG — на них нет VPN-клиентов.</li>
+<li>Много устройств, неудобно ставить клиент на каждое.</li>
+<li>Хочется, чтобы VPN работал «просто так», без включения.</li>
+</ul>
+<h2 id="kakie-routery-podhodyat">Какие роутеры подходят</h2>
+<table>
+<thead>
+<tr>
+<th>Вариант</th>
+<th>Сложность</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Роутер с OpenWrt + пакеты для Xray / sing-box</td>
+<td>Средняя–высокая</td>
+</tr>
+<tr>
+<td>Keenetic с нужными компонентами</td>
+<td>Средняя</td>
+</tr>
+<tr>
+<td>Отдельная мини-приставка или ПК как шлюз</td>
+<td>Высокая</td>
+</tr>
+</tbody>
+</table>
+<h2 id="obschij-poryadok">Общий порядок</h2>
+<ol>
+<li>Убедитесь, что роутер поддерживает установку клиента VLESS.</li>
+<li>Установите нужный пакет.</li>
+<li>Добавьте ключ или подписку от сервиса.</li>
+<li>Настройте, какой трафик идёт через VPN: весь или выборочно — <a href="/happ-marshrutizaciya/">про маршрутизацию</a>.</li>
+</ol>
+<h2 id="alternativa">Альтернатива</h2>
+<p>Если роутер не подходит, поставьте на телевизор приставку на Android TV и Happ — <a href="/happ-android-tv/">инструкция</a>.</p>
+<p>Подписка Mamba VPN работает на 10 устройствах. <a href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_vpn-na-routere">3 дня за 10 ₽</a>.</p>
+</div>
+    
+    <section class="faq"><h2 id="voprosy">Частые вопросы</h2>
+      <details><summary>Любой ли роутер подходит?</summary><p>Нет. Нужен роутер, на который можно поставить клиент VLESS: обычно с прошивкой OpenWrt или Keenetic с соответствующими компонентами.</p></details><details><summary>Замедлит ли VPN домашний интернет?</summary><p>Зависит от мощности роутера: шифрование нагружает процессор. Слабые роутеры могут снизить скорость.</p></details>
+    </section>
+    
+    <aside class="promo">
+  <div class="promo__badge">выбор редакции</div>
+  <h2 class="promo__title">Mamba VPN: ключ для Happ за пару минут</h2>
+  <p>Подписка приходит в Telegram-боте @mamba_vpn_bot и добавляется в Happ одной ссылкой. VLESS Reality, 140+ серверов в 20+ странах, до 10 устройств на одну подписку.</p>
+  <ul class="promo__list">
+    <li>Пробный период — 3 дня за 10 ₽</li>
+    <li>Дальше 249 ₽ в месяц, можно отменить</li>
+    <li>Оплата: СБП, «Мир», USDT, Telegram Stars</li>
+  </ul>
+  <a class="btn btn--big" href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_vpn-na-routere">Попробовать Mamba VPN — 3 дня за 10 ₽</a>
+</aside>
+
+    
+    
+    <section class="rel"><h2 class="rel__h">Читайте также</h2>
+      <div class="cards cards--2"><article class="card">
+  <div class="tags"><a href="/tema/vybor/">#сравнение</a><a href="/tema/nachinayushim/">#для начинающих</a></div>
+  <h3><a href="/vpn-dlya-rossii/">VPN для России в 2026: что работает и как выбрать</a></h3>
+  <p>Какой VPN работает в России в 2026 году: почему старые протоколы работают нестабильно, что выбрать вместо них, как подключиться на телефоне и компьютере.</p>
+  <div class="meta">15 декабря 2026 · 2 мин</div>
+</article>
+<article class="card">
+  <div class="tags"><a href="/tema/happ/">#happ</a><a href="/tema/nachinayushim/">#для начинающих</a></div>
+  <h3><a href="/happ-konfigi/">Конфиги для Happ: форматы, импорт и где их взять</a></h3>
+  <p>Что такое конфиг для Happ, чем vless:// отличается от подписки и JSON, как импортировать конфиг из буфера, файла или QR-кода.</p>
+  <div class="meta">15 декабря 2026 · 2 мин</div>
+</article>
+<article class="card">
+  <div class="tags"><a href="/tema/happ/">#happ</a><a href="/tema/nachinayushim/">#для начинающих</a></div>
+  <h3><a href="/happ-kak-dobavit-klyuch/">Как добавить ключ в Happ: пошаговая инструкция</a></h3>
+  <p>Как добавить ключ или подписку в Happ на iPhone, Android, Windows и macOS: из буфера обмена, по QR-коду и по ссылке. С разбором ошибок импорта.</p>
+  <div class="meta">15 декабря 2026 · 2 мин</div>
+</article>
+<article class="card">
+  <div class="tags"><a href="/tema/happ/">#happ</a><a href="/tema/nachinayushim/">#для начинающих</a></div>
+  <h3><a href="/happ-oficialnyj/">Официальный Happ: как отличить оригинал от подделки</a></h3>
+  <p>Какой сайт у Happ официальный, как найти настоящее приложение в App Store и Google Play и по каким признакам распознать поддельный клиент.</p>
+  <div class="meta">15 декабря 2026 · 1 мин</div>
+</article>
+</div>
+    </section>
+    
+  </article>
+  <aside class="side">
+    <div class="side__box">
+      <div class="side__k">Пробный период</div>
+      <div class="side__v">3 дня за 10 ₽</div>
+      <p>Mamba VPN: ключ для Happ приходит в Telegram-боте @mamba_vpn_bot.</p>
+      <a class="btn" href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_vpn-na-routere">3 дня за 10 ₽</a>
+    </div>
+  </aside>
+</div>
+
+</main>
+<footer class="foot">
+  <div class="wrap foot__in">
+    <div>
+      <a class="logo logo--sm" href="/">впн·журнал<span>.</span></a>
+      <p>VPN, Happ и Telegram-боты простыми словами.</p>
+      <p class="muted">Сайт сотрудничает с Mamba VPN, ссылки на Mamba VPN партнёрские. Сайт не является официальным сайтом Happ, Telegram или других упомянутых сервисов. Используйте VPN в соответствии с законодательством вашей страны.</p>
+    </div>
+    <nav class="foot__nav">
+      <a href="/stati/">Все статьи</a>
+      <a href="/tema/">Темы</a>
+      <a href="/o-proekte/">О проекте</a>
+      <a href="/feed.xml">RSS</a>
+    </nav>
+  </div>
+  <div class="wrap foot__copy">© 2026 VPN Журнал</div>
+</footer>
+</body>
+</html>

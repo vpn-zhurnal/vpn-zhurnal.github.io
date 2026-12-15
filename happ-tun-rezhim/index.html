@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Режим TUN в Happ: что это и когда включать — VPN Журнал</title>
+<meta name="description" content="Что такое режим TUN в Happ на Windows и macOS, чем он отличается от системного прокси, как его включить и почему для него нужны права администратора.">
+<link rel="canonical" href="https://vpn-zhurnal.com/happ-tun-rezhim/">
+<meta name="theme-color" content="#f7f7f5">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Режим TUN в Happ: что это и когда включать">
+<meta property="og:description" content="Что такое режим TUN в Happ на Windows и macOS, чем он отличается от системного прокси, как его включить и почему для него нужны права администратора.">
+<meta property="og:url" content="https://vpn-zhurnal.com/happ-tun-rezhim/">
+<meta property="og:locale" content="ru_RU">
+
+<link rel="alternate" type="application/rss+xml" title="VPN Журнал" href="/feed.xml">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top__in">
+    <a class="logo" href="/">впн·журнал<span>.</span></a>
+    <nav class="nav">
+      <a href="/stati/">Статьи</a>
+      <a href="/tema/">Темы</a>
+      <a href="/o-proekte/">О проекте</a>
+      <a class="nav__cta" href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_happ-tun-rezhim">3 дня за 10 ₽</a>
+    </nav>
+  </div>
+</header>
+<main>
+
+
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Режим TUN в Happ: что это и когда включать","description":"Что такое режим TUN в Happ на Windows и macOS, чем он отличается от системного прокси, как его включить и почему для него нужны права администратора.","datePublished":"2026-12-15","dateModified":"2026-12-15","inLanguage":"ru","mainEntityOfPage":"https://vpn-zhurnal.com/happ-tun-rezhim/","author":{"@type":"Organization","name":"VPN Журнал","url":"https://vpn-zhurnal.com"},"publisher":{"@type":"Organization","name":"VPN Журнал","url":"https://vpn-zhurnal.com"}}</script>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Нужен ли TUN на телефоне?","acceptedAnswer":{"@type":"Answer","text":"На iPhone и Android Happ работает через системный VPN, отдельно включать TUN не требуется."}},{"@type":"Question","name":"Почему TUN не включается на Windows?","acceptedAnswer":{"@type":"Answer","text":"Нужны права администратора. Запустите Happ через правый клик → «Запуск от имени администратора»."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://vpn-zhurnal.com/"},{"@type":"ListItem","position":2,"name":"Happ: ключи, установка, ошибки","item":"https://vpn-zhurnal.com/tema/happ/"},{"@type":"ListItem","position":3,"name":"Режим TUN в Happ: что это и когда включать"}]}</script>
+<div class="wrap article-grid">
+  <article class="post">
+    <nav class="crumbs"><a href="/">Главная</a> / <a href="/tema/happ/">happ</a></nav>
+    <div class="tags"><a href="/tema/happ/">#happ</a><a href="/tema/pk/">#пк</a></div>
+    <h1>Режим TUN в Happ: что это и когда включать</h1>
+    <div class="meta">15 декабря 2026 · 1 мин чтения</div>
+    
+    
+    <details class="toc" open><summary>Содержание</summary><ol><li><a href="#tun-ili-sistemnyj-proksi">TUN или системный прокси</a></li><li><a href="#kak-vklyuchit-tun">Как включить TUN</a></li><li><a href="#chastye-problemy">Частые проблемы</a></li></ol></details>
+    
+    <div class="prose"><p>Режим TUN в Happ создаёт на компьютере виртуальный сетевой адаптер, и через VPN идёт весь трафик: браузеры, игры, мессенджеры и программы без настроек прокси. В режиме системного прокси через VPN идут только программы, которые используют системный прокси. TUN нужен, если что-то работает мимо VPN.</p>
+<blockquote>
+<p><strong>Коротко</strong></p>
+<ul>
+<li>TUN — весь трафик компьютера через VPN.</li>
+<li>Системный прокси — только браузеры и часть программ.</li>
+<li>На Windows для TUN нужны права администратора.</li>
+</ul>
+</blockquote>
+<h2 id="tun-ili-sistemnyj-proksi">TUN или системный прокси</h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Системный прокси</th>
+<th>TUN</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Браузеры</td>
+<td>Да</td>
+<td>Да</td>
+</tr>
+<tr>
+<td>Игры, мессенджеры</td>
+<td>Не всегда</td>
+<td>Да</td>
+</tr>
+<tr>
+<td>Права администратора</td>
+<td>Не нужны</td>
+<td>Нужны на Windows</td>
+</tr>
+<tr>
+<td>Нагрузка</td>
+<td>Ниже</td>
+<td>Немного выше</td>
+</tr>
+</tbody>
+</table>
+<h2 id="kak-vklyuchit-tun">Как включить TUN</h2>
+<ol>
+<li>Закройте Happ.</li>
+<li>Запустите его от имени администратора (Windows) или подтвердите запрос системы (macOS).</li>
+<li>В настройках выберите режим TUN.</li>
+<li>Подключитесь к серверу.</li>
+</ol>
+<h2 id="chastye-problemy">Частые проблемы</h2>
+<ul>
+<li><strong>TUN не включается</strong> — нет прав администратора.</li>
+<li><strong>Нет интернета после включения</strong> — конфликт с другим VPN или антивирусом, отключите их.</li>
+<li><strong>Не открываются локальные адреса</strong> (принтер, роутер) — настройте маршрутизацию: <a href="/happ-marshrutizaciya/">«Маршрутизация в Happ»</a>.</li>
+</ul>
+<p>Установка на ПК — <a href="/happ-na-pk/">«Happ на ПК»</a>. Ошибки — <a href="/happ-windows-oshibki/">«Happ на Windows не подключается»</a>. Подписка Mamba VPN — <a href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_happ-tun-rezhim">3 дня за 10 ₽</a>.</p>
+</div>
+    
+    <section class="faq"><h2 id="voprosy">Частые вопросы</h2>
+      <details><summary>Нужен ли TUN на телефоне?</summary><p>На iPhone и Android Happ работает через системный VPN, отдельно включать TUN не требуется.</p></details><details><summary>Почему TUN не включается на Windows?</summary><p>Нужны права администратора. Запустите Happ через правый клик → «Запуск от имени администратора».</p></details>
+    </section>
+    
+    <aside class="promo">
+  <div class="promo__badge">выбор редакции</div>
+  <h2 class="promo__title">Mamba VPN: ключ для Happ за пару минут</h2>
+  <p>Подписка приходит в Telegram-боте @mamba_vpn_bot и добавляется в Happ одной ссылкой. VLESS Reality, 140+ серверов в 20+ странах, до 10 устройств на одну подписку.</p>
+  <ul class="promo__list">
+    <li>Пробный период — 3 дня за 10 ₽</li>
+    <li>Дальше 249 ₽ в месяц, можно отменить</li>
+    <li>Оплата: СБП, «Мир», USDT, Telegram Stars</li>
+  </ul>
+  <a class="btn btn--big" href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_happ-tun-rezhim">Попробовать Mamba VPN — 3 дня за 10 ₽</a>
+</aside>
+
+    
+    
+    <section class="rel"><h2 class="rel__h">Читайте также</h2>
+      <div class="cards cards--2"><article class="card">
+  <div class="tags"><a href="/tema/happ/">#happ</a><a href="/tema/pk/">#пк</a></div>
+  <h3><a href="/happ-na-pk/">Happ на ПК: как установить и настроить на Windows</a></h3>
+  <p>Пошаговая установка Happ на компьютер с Windows: где скачать, как добавить подписку, включить системный прокси или TUN-режим и что делать, если не подключается.</p>
+  <div class="meta">15 декабря 2026 · 2 мин</div>
+</article>
+<article class="card">
+  <div class="tags"><a href="/tema/happ/">#happ</a><a href="/tema/pk/">#пк</a></div>
+  <h3><a href="/happ-windows-oshibki/">Happ на Windows не подключается: причины и решения</a></h3>
+  <p>Почему Happ на Windows не подключается или подключается без интернета: антивирус, другие VPN, режим TUN, время на компьютере, истёкшая подписка. Пошаговые решения.</p>
+  <div class="meta">15 декабря 2026 · 2 мин</div>
+</article>
+<article class="card">
+  <div class="tags"><a href="/tema/happ/">#happ</a><a href="/tema/pk/">#пк</a></div>
+  <h3><a href="/happ-macos/">Happ на Mac: установка и настройка на macOS</a></h3>
+  <p>Как установить Happ на Mac из App Store или с официального сайта, добавить подписку, разрешить VPN-конфигурацию и решить частые проблемы на macOS.</p>
+  <div class="meta">15 декабря 2026 · 1 мин</div>
+</article>
+<article class="card">
+  <div class="tags"><a href="/tema/happ/">#happ</a></div>
+  <h3><a href="/happ-klyuchi/">Ключи для Happ: где взять рабочий ключ и как его добавить</a></h3>
+  <p>Где взять рабочий ключ или подписку для Happ, чем ключ отличается от подписки, как добавить его на iPhone, Android и ПК и почему бесплатные ключи быстро перестают работать.</p>
+  <div class="meta">15 декабря 2026 · 3 мин</div>
+</article>
+</div>
+    </section>
+    
+  </article>
+  <aside class="side">
+    <div class="side__box">
+      <div class="side__k">Пробный период</div>
+      <div class="side__v">3 дня за 10 ₽</div>
+      <p>Mamba VPN: ключ для Happ приходит в Telegram-боте @mamba_vpn_bot.</p>
+      <a class="btn" href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_happ-tun-rezhim">3 дня за 10 ₽</a>
+    </div>
+  </aside>
+</div>
+
+</main>
+<footer class="foot">
+  <div class="wrap foot__in">
+    <div>
+      <a class="logo logo--sm" href="/">впн·журнал<span>.</span></a>
+      <p>VPN, Happ и Telegram-боты простыми словами.</p>
+      <p class="muted">Сайт сотрудничает с Mamba VPN, ссылки на Mamba VPN партнёрские. Сайт не является официальным сайтом Happ, Telegram или других упомянутых сервисов. Используйте VPN в соответствии с законодательством вашей страны.</p>
+    </div>
+    <nav class="foot__nav">
+      <a href="/stati/">Все статьи</a>
+      <a href="/tema/">Темы</a>
+      <a href="/o-proekte/">О проекте</a>
+      <a href="/feed.xml">RSS</a>
+    </nav>
+  </div>
+  <div class="wrap foot__copy">© 2026 VPN Журнал</div>
+</footer>
+</body>
+</html>

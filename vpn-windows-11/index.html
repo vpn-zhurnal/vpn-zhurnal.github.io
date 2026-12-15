@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VPN на Windows 11: встроенный и через приложение — VPN Журнал</title>
+<meta name="description" content="Как настроить VPN на Windows 11: встроенные настройки для IKEv2 и L2TP, клиент Happ для VLESS, режим TUN. Что выбрать и как проверить, что VPN работает.">
+<link rel="canonical" href="https://vpn-zhurnal.com/vpn-windows-11/">
+<meta name="theme-color" content="#f7f7f5">
+<meta property="og:type" content="article">
+<meta property="og:title" content="VPN на Windows 11: встроенный и через приложение">
+<meta property="og:description" content="Как настроить VPN на Windows 11: встроенные настройки для IKEv2 и L2TP, клиент Happ для VLESS, режим TUN. Что выбрать и как проверить, что VPN работает.">
+<meta property="og:url" content="https://vpn-zhurnal.com/vpn-windows-11/">
+<meta property="og:locale" content="ru_RU">
+
+<link rel="alternate" type="application/rss+xml" title="VPN Журнал" href="/feed.xml">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top__in">
+    <a class="logo" href="/">впн·журнал<span>.</span></a>
+    <nav class="nav">
+      <a href="/stati/">Статьи</a>
+      <a href="/tema/">Темы</a>
+      <a href="/o-proekte/">О проекте</a>
+      <a class="nav__cta" href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_vpn-windows-11">3 дня за 10 ₽</a>
+    </nav>
+  </div>
+</header>
+<main>
+
+
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"VPN на Windows 11: встроенный и через приложение","description":"Как настроить VPN на Windows 11: встроенные настройки для IKEv2 и L2TP, клиент Happ для VLESS, режим TUN. Что выбрать и как проверить, что VPN работает.","datePublished":"2026-12-15","dateModified":"2026-12-15","inLanguage":"ru","mainEntityOfPage":"https://vpn-zhurnal.com/vpn-windows-11/","author":{"@type":"Organization","name":"VPN Журнал","url":"https://vpn-zhurnal.com"},"publisher":{"@type":"Organization","name":"VPN Журнал","url":"https://vpn-zhurnal.com"}}</script>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Можно ли подключить VLESS через встроенный VPN Windows?","acceptedAnswer":{"@type":"Answer","text":"Нет. Встроенный VPN Windows поддерживает IKEv2, L2TP, PPTP и SSTP. Для VLESS нужен клиент, например Happ."}},{"@type":"Question","name":"Где настройки VPN в Windows 11?","acceptedAnswer":{"@type":"Answer","text":"Параметры → Сеть и Интернет → VPN."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://vpn-zhurnal.com/"},{"@type":"ListItem","position":2,"name":"VPN на компьютере","item":"https://vpn-zhurnal.com/tema/pk/"},{"@type":"ListItem","position":3,"name":"VPN на Windows 11: встроенный и через приложение"}]}</script>
+<div class="wrap article-grid">
+  <article class="post">
+    <nav class="crumbs"><a href="/">Главная</a> / <a href="/tema/pk/">пк</a></nav>
+    <div class="tags"><a href="/tema/pk/">#пк</a></div>
+    <h1>VPN на Windows 11: встроенный и через приложение</h1>
+    <div class="meta">15 декабря 2026 · 1 мин чтения</div>
+    
+    
+    <details class="toc" open><summary>Содержание</summary><ol><li><a href="#sposob-1-vstroennyj-vpn-windows-11">Способ 1. Встроенный VPN Windows 11</a></li><li><a href="#sposob-2-happ-dlya-vless">Способ 2. Happ для VLESS</a></li><li><a href="#sravnenie">Сравнение</a></li><li><a href="#kak-proverit-chto-rabotaet">Как проверить, что работает</a></li></ol></details>
+    
+    <div class="prose"><p>На Windows 11 VPN можно настроить двумя способами: через встроенные параметры (Параметры → Сеть и Интернет → VPN) для протоколов IKEv2, L2TP, PPTP и SSTP или через клиент Happ для VLESS. Встроенный вариант подходит для рабочих сетей, для повседневного VPN удобнее Happ с подпиской.</p>
+<blockquote>
+<p><strong>Коротко</strong></p>
+<ul>
+<li>Встроенный VPN: только IKEv2, L2TP, PPTP, SSTP.</li>
+<li>VLESS: через Happ.</li>
+<li>Для всех программ — режим TUN.</li>
+</ul>
+</blockquote>
+<h2 id="sposob-1-vstroennyj-vpn-windows-11">Способ 1. Встроенный VPN Windows 11</h2>
+<ol>
+<li>Параметры → Сеть и Интернет → VPN → «Добавить VPN».</li>
+<li>Поставщик: Windows (встроенные).</li>
+<li>Введите адрес сервера, тип VPN, логин и пароль от сервиса или работодателя.</li>
+<li>Сохраните и нажмите «Подключиться».</li>
+</ol>
+<h2 id="sposob-2-happ-dlya-vless">Способ 2. Happ для VLESS</h2>
+<ol>
+<li>Скачайте Happ для Windows с happ.su или GitHub Happ-proxy.</li>
+<li>Добавьте подписку через «+».</li>
+<li>Выберите режим: системный прокси или TUN — <a href="/happ-tun-rezhim/">разница</a>.</li>
+<li>Подключитесь.</li>
+</ol>
+<p>Подробно — <a href="/happ-na-pk/">«Happ на ПК»</a>.</p>
+<h2 id="sravnenie">Сравнение</h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Встроенный VPN</th>
+<th>Happ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Протоколы</td>
+<td>IKEv2, L2TP, PPTP, SSTP</td>
+<td>VLESS, VMess, Trojan, SS</td>
+</tr>
+<tr>
+<td>Подписки</td>
+<td>Нет</td>
+<td>Да</td>
+</tr>
+<tr>
+<td>Где пригодится</td>
+<td>Корпоративные сети</td>
+<td>Повседневный VPN</td>
+</tr>
+</tbody>
+</table>
+<h2 id="kak-proverit-chto-rabotaet">Как проверить, что работает</h2>
+<p>Откройте сайт проверки IP — страна должна совпадать с выбранным сервером. Подробнее — <a href="/proverit-rabotu-vpn/">«Как проверить, работает ли VPN»</a>.</p>
+<p>Подписка Mamba VPN для Happ — <a href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_vpn-windows-11">3 дня за 10 ₽</a>.</p>
+</div>
+    
+    <section class="faq"><h2 id="voprosy">Частые вопросы</h2>
+      <details><summary>Можно ли подключить VLESS через встроенный VPN Windows?</summary><p>Нет. Встроенный VPN Windows поддерживает IKEv2, L2TP, PPTP и SSTP. Для VLESS нужен клиент, например Happ.</p></details><details><summary>Где настройки VPN в Windows 11?</summary><p>Параметры → Сеть и Интернет → VPN.</p></details>
+    </section>
+    
+    <aside class="promo">
+  <div class="promo__badge">выбор редакции</div>
+  <h2 class="promo__title">Mamba VPN: ключ для Happ за пару минут</h2>
+  <p>Подписка приходит в Telegram-боте @mamba_vpn_bot и добавляется в Happ одной ссылкой. VLESS Reality, 140+ серверов в 20+ странах, до 10 устройств на одну подписку.</p>
+  <ul class="promo__list">
+    <li>Пробный период — 3 дня за 10 ₽</li>
+    <li>Дальше 249 ₽ в месяц, можно отменить</li>
+    <li>Оплата: СБП, «Мир», USDT, Telegram Stars</li>
+  </ul>
+  <a class="btn btn--big" href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_vpn-windows-11">Попробовать Mamba VPN — 3 дня за 10 ₽</a>
+</aside>
+
+    
+    
+    <section class="rel"><h2 class="rel__h">Читайте также</h2>
+      <div class="cards cards--2"><article class="card">
+  <div class="tags"><a href="/tema/happ/">#happ</a><a href="/tema/pk/">#пк</a></div>
+  <h3><a href="/happ-na-pk/">Happ на ПК: как установить и настроить на Windows</a></h3>
+  <p>Пошаговая установка Happ на компьютер с Windows: где скачать, как добавить подписку, включить системный прокси или TUN-режим и что делать, если не подключается.</p>
+  <div class="meta">15 декабря 2026 · 2 мин</div>
+</article>
+<article class="card">
+  <div class="tags"><a href="/tema/happ/">#happ</a><a href="/tema/pk/">#пк</a></div>
+  <h3><a href="/happ-windows-oshibki/">Happ на Windows не подключается: причины и решения</a></h3>
+  <p>Почему Happ на Windows не подключается или подключается без интернета: антивирус, другие VPN, режим TUN, время на компьютере, истёкшая подписка. Пошаговые решения.</p>
+  <div class="meta">15 декабря 2026 · 2 мин</div>
+</article>
+<article class="card">
+  <div class="tags"><a href="/tema/happ/">#happ</a><a href="/tema/pk/">#пк</a></div>
+  <h3><a href="/happ-macos/">Happ на Mac: установка и настройка на macOS</a></h3>
+  <p>Как установить Happ на Mac из App Store или с официального сайта, добавить подписку, разрешить VPN-конфигурацию и решить частые проблемы на macOS.</p>
+  <div class="meta">15 декабря 2026 · 1 мин</div>
+</article>
+<article class="card">
+  <div class="tags"><a href="/tema/pk/">#пк</a></div>
+  <h3><a href="/vpn-na-pk/">VPN на ПК: как установить на Windows и macOS</a></h3>
+  <p>Как поставить VPN на компьютер с Windows или macOS: клиент Happ, подписка, режимы системного прокси и TUN, VPN только для браузера. Пошагово.</p>
+  <div class="meta">15 декабря 2026 · 1 мин</div>
+</article>
+</div>
+    </section>
+    
+  </article>
+  <aside class="side">
+    <div class="side__box">
+      <div class="side__k">Пробный период</div>
+      <div class="side__v">3 дня за 10 ₽</div>
+      <p>Mamba VPN: ключ для Happ приходит в Telegram-боте @mamba_vpn_bot.</p>
+      <a class="btn" href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_vpn-windows-11">3 дня за 10 ₽</a>
+    </div>
+  </aside>
+</div>
+
+</main>
+<footer class="foot">
+  <div class="wrap foot__in">
+    <div>
+      <a class="logo logo--sm" href="/">впн·журнал<span>.</span></a>
+      <p>VPN, Happ и Telegram-боты простыми словами.</p>
+      <p class="muted">Сайт сотрудничает с Mamba VPN, ссылки на Mamba VPN партнёрские. Сайт не является официальным сайтом Happ, Telegram или других упомянутых сервисов. Используйте VPN в соответствии с законодательством вашей страны.</p>
+    </div>
+    <nav class="foot__nav">
+      <a href="/stati/">Все статьи</a>
+      <a href="/tema/">Темы</a>
+      <a href="/o-proekte/">О проекте</a>
+      <a href="/feed.xml">RSS</a>
+    </nav>
+  </div>
+  <div class="wrap foot__copy">© 2026 VPN Журнал</div>
+</footer>
+</body>
+</html>
