@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VPN работает по Wi-Fi, но не на мобильном: разбор — VPN Журнал</title>
+<meta name="description" content="Почему VPN подключается по Wi-Fi, а на мобильном интернете нет. Как отличить ограничения сети от проблемы сервера и что поменять в Happ по шагам.">
+<link rel="canonical" href="https://vpn-zhurnal.com/vpn-wifi-da-lte-net/">
+<meta name="theme-color" content="#f7f7f5">
+<meta property="og:type" content="article">
+<meta property="og:title" content="VPN работает по Wi-Fi, но не на мобильном: разбор">
+<meta property="og:description" content="Почему VPN подключается по Wi-Fi, а на мобильном интернете нет. Как отличить ограничения сети от проблемы сервера и что поменять в Happ по шагам.">
+<meta property="og:url" content="https://vpn-zhurnal.com/vpn-wifi-da-lte-net/">
+<meta property="og:locale" content="ru_RU">
+
+<link rel="alternate" type="application/rss+xml" title="VPN Журнал" href="/feed.xml">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top__in">
+    <a class="logo" href="/">впн·журнал<span>.</span></a>
+    <nav class="nav">
+      <a href="/stati/">Статьи</a>
+      <a href="/tema/">Темы</a>
+      <a href="/o-proekte/">О проекте</a>
+      <a class="nav__cta" href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_vpn-wifi-da-lte-net">3 дня за 10 ₽</a>
+    </nav>
+  </div>
+</header>
+<main>
+
+
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"VPN работает по Wi-Fi, но не на мобильном: разбор","description":"Почему VPN подключается по Wi-Fi, а на мобильном интернете нет. Как отличить ограничения сети от проблемы сервера и что поменять в Happ по шагам.","datePublished":"2026-12-05","dateModified":"2026-12-05","inLanguage":"ru","mainEntityOfPage":"https://vpn-zhurnal.com/vpn-wifi-da-lte-net/","author":{"@type":"Organization","name":"VPN Журнал","url":"https://vpn-zhurnal.com"},"publisher":{"@type":"Organization","name":"VPN Журнал","url":"https://vpn-zhurnal.com"}}</script>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Почему VPN работает только на Wi-Fi?","acceptedAnswer":{"@type":"Answer","text":"Либо мобильная сеть хуже пропускает выбранный протокол, либо в сети действуют ограничения. Проверьте, открываются ли сайты на мобильном интернете без VPN."}},{"@type":"Question","name":"Какой протокол лучше для мобильного интернета?","acceptedAnswer":{"@type":"Answer","text":"Универсального ответа нет. Попробуйте по очереди серверы с REALITY, xHTTP и gRPC и оставьте тот, что работает стабильнее."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://vpn-zhurnal.com/"},{"@type":"ListItem","position":2,"name":"Happ: ключи, установка, ошибки","item":"https://vpn-zhurnal.com/tema/happ/"},{"@type":"ListItem","position":3,"name":"VPN работает по Wi-Fi, но не на мобильном: разбор"}]}</script>
+<div class="wrap article-grid">
+  <article class="post">
+    <nav class="crumbs"><a href="/">Главная</a> / <a href="/tema/happ/">happ</a></nav>
+    <div class="tags"><a href="/tema/happ/">#happ</a><a href="/tema/android/">#android</a><a href="/tema/iphone/">#iphone</a></div>
+    <h1>VPN работает по Wi-Fi, но не на мобильном: разбор</h1>
+    <div class="meta">5 декабря 2026 · 2 мин чтения</div>
+    
+    
+    <details class="toc" open><summary>Содержание</summary><ol><li><a href="#shag-1-otdelite-set-ot-vpn">Шаг 1. Отделите сеть от VPN</a></li><li><a href="#shag-2-esli-set-rabotaet-a-vpn-net">Шаг 2. Если сеть работает, а VPN нет</a></li><li><a href="#shag-3-nastrojki-telefona">Шаг 3. Настройки телефона</a></li><li><a href="#esli-nichego-ne-pomoglo">Если ничего не помогло</a></li></ol></details>
+    
+    <div class="prose"><p>Если VPN подключается по Wi-Fi, но не на мобильном интернете, сначала отключите VPN и откройте любой сайт через LTE. Не открывается — это ограничения сети, и настройки тут не помогут. Открывается — дело в сервере или протоколе: смените страну и транспорт в Happ, обновите подписку и отключите экономию заряда.</p>
+<blockquote>
+<p><strong>Коротко</strong></p>
+<ul>
+<li>Без VPN на LTE сайты не открываются — дело в сети.</li>
+<li>Открываются — меняйте сервер и протокол.</li>
+<li>Обновите подписку в Happ.</li>
+<li>Отключите энергосбережение для Happ.</li>
+</ul>
+</blockquote>
+<h2 id="shag-1-otdelite-set-ot-vpn">Шаг 1. Отделите сеть от VPN</h2>
+<table>
+<thead>
+<tr>
+<th>Без VPN на LTE</th>
+<th>С VPN на LTE</th>
+<th>Что это</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Сайты не открываются</td>
+<td>Не подключается</td>
+<td>Ограничения сети, см. <a href="/belye-spiski-chto-eto/">белые списки</a></td>
+</tr>
+<tr>
+<td>Сайты открываются</td>
+<td>Не подключается</td>
+<td>Проблема сервера или протокола</td>
+</tr>
+<tr>
+<td>Сайты открываются</td>
+<td>Подключается, но медленно</td>
+<td>Перегружен сервер или далеко страна</td>
+</tr>
+</tbody>
+</table>
+<h2 id="shag-2-esli-set-rabotaet-a-vpn-net">Шаг 2. Если сеть работает, а VPN нет</h2>
+<ol>
+<li><strong>Обновите подписку.</strong> В Happ потяните список серверов вниз или нажмите значок обновления.</li>
+<li><strong>Смените сервер.</strong> Выберите ближайшую страну с наименьшим пингом.</li>
+<li><strong>Смените транспорт.</strong> Попробуйте по очереди серверы с REALITY, xHTTP и gRPC. Разницу объяснили в статье <a href="/xhttp-i-grpc/">«xHTTP и gRPC в VLESS»</a>.</li>
+<li><strong>Перезапустите Happ</strong> и включите VPN заново.</li>
+<li><strong>Проверьте дату и время</strong> на телефоне: они должны ставиться автоматически.</li>
+</ol>
+<h2 id="shag-3-nastrojki-telefona">Шаг 3. Настройки телефона</h2>
+<ul>
+<li><strong>Android:</strong> отключите оптимизацию батареи для Happ: «Настройки → Приложения → Happ → Батарея → Без ограничений».</li>
+<li><strong>iPhone:</strong> выключите режим энергосбережения и проверьте, что у Happ разрешены сотовые данные.</li>
+<li>Отключите режим экономии трафика.</li>
+</ul>
+<h2 id="esli-nichego-ne-pomoglo">Если ничего не помогло</h2>
+<p>Напишите в поддержку своего VPN: укажите оператора, город, модель телефона и какие серверы пробовали. Как составить такое сообщение — в статье <a href="/vpn-podderzhka/">«Как написать в поддержку VPN»</a>. Общий разбор — в статье <a href="/happ-ne-rabotaet/">«Happ не подключается»</a>.</p>
+<p>У Mamba VPN 140+ серверов в 20+ странах и три транспорта VLESS на выбор. Поддержка — @mambavpnsupport.</p>
+<p><a href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_vpn-wifi-da-lte-net">Попробовать Mamba VPN — 3 дня за 10 ₽</a></p>
+</div>
+    
+    <section class="faq"><h2 id="voprosy">Частые вопросы</h2>
+      <details><summary>Почему VPN работает только на Wi-Fi?</summary><p>Либо мобильная сеть хуже пропускает выбранный протокол, либо в сети действуют ограничения. Проверьте, открываются ли сайты на мобильном интернете без VPN.</p></details><details><summary>Какой протокол лучше для мобильного интернета?</summary><p>Универсального ответа нет. Попробуйте по очереди серверы с REALITY, xHTTP и gRPC и оставьте тот, что работает стабильнее.</p></details>
+    </section>
+    
+    <aside class="promo">
+  <div class="promo__badge">выбор редакции</div>
+  <h2 class="promo__title">Mamba VPN: ключ для Happ за пару минут</h2>
+  <p>Подписка приходит в Telegram-боте @mamba_vpn_bot и добавляется в Happ одной ссылкой. VLESS Reality, 140+ серверов в 20+ странах, до 10 устройств на одну подписку.</p>
+  <ul class="promo__list">
+    <li>Пробный период — 3 дня за 10 ₽</li>
+    <li>Дальше 249 ₽ в месяц, можно отменить</li>
+    <li>Оплата: СБП, «Мир», USDT, Telegram Stars</li>
+  </ul>
+  <a class="btn btn--big" href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_vpn-wifi-da-lte-net">Попробовать Mamba VPN — 3 дня за 10 ₽</a>
+</aside>
+
+    
+    
+    <section class="rel"><h2 class="rel__h">Читайте также</h2>
+      <div class="cards cards--2"><article class="card">
+  <div class="tags"><a href="/tema/happ/">#happ</a><a href="/tema/android/">#android</a><a href="/tema/iphone/">#iphone</a></div>
+  <h3><a href="/vpn-i-marketplejsy/">Wildberries и Ozon с включённым VPN</a></h3>
+  <p>Почему Wildberries и Ozon медленно грузятся, показывают другие цены или не открываются с VPN, и как настроить телефон, чтобы маркетплейсы шли напрямую.</p>
+  <div class="meta">3 декабря 2026 · 1 мин</div>
+</article>
+<article class="card">
+  <div class="tags"><a href="/tema/happ/">#happ</a><a href="/tema/android/">#android</a><a href="/tema/iphone/">#iphone</a></div>
+  <h3><a href="/vpn-i-bank/">Банковское приложение не работает с VPN: что делать</a></h3>
+  <p>Почему банковское приложение не открывается или просит отключить VPN, и как пользоваться банком без постоянного включения и выключения VPN: раздельное туннелирование.</p>
+  <div class="meta">1 декабря 2026 · 2 мин</div>
+</article>
+<article class="card">
+  <div class="tags"><a href="/tema/happ/">#happ</a><a href="/tema/android/">#android</a><a href="/tema/iphone/">#iphone</a></div>
+  <h3><a href="/vpn-razryvaetsya/">VPN постоянно отключается: причины и решения</a></h3>
+  <p>Почему VPN отключается сам: энергосбережение, смена сети, перегруженный сервер, устаревшая подписка. Пошаговые решения для Android, iPhone и компьютера.</p>
+  <div class="meta">28 ноября 2026 · 1 мин</div>
+</article>
+<article class="card">
+  <div class="tags"><a href="/tema/happ/">#happ</a><a href="/tema/iphone/">#iphone</a></div>
+  <h3><a href="/happ-plus-klyuchi/">Ключи для Happ Plus: какие подходят и как их добавить</a></h3>
+  <p>Подходят ли обычные ключи и подписки к Happ Plus, где их взять и как добавить в приложение на iPhone. Разбираем частые ошибки при импорте.</p>
+  <div class="meta">15 декабря 2026 · 2 мин</div>
+</article>
+</div>
+    </section>
+    
+  </article>
+  <aside class="side">
+    <div class="side__box">
+      <div class="side__k">Пробный период</div>
+      <div class="side__v">3 дня за 10 ₽</div>
+      <p>Mamba VPN: ключ для Happ приходит в Telegram-боте @mamba_vpn_bot.</p>
+      <a class="btn" href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_vpn-wifi-da-lte-net">3 дня за 10 ₽</a>
+    </div>
+  </aside>
+</div>
+
+</main>
+<footer class="foot">
+  <div class="wrap foot__in">
+    <div>
+      <a class="logo logo--sm" href="/">впн·журнал<span>.</span></a>
+      <p>VPN, Happ и Telegram-боты простыми словами.</p>
+      <p class="muted">Сайт сотрудничает с Mamba VPN, ссылки на Mamba VPN партнёрские. Сайт не является официальным сайтом Happ, Telegram или других упомянутых сервисов. Используйте VPN в соответствии с законодательством вашей страны.</p>
+    </div>
+    <nav class="foot__nav">
+      <a href="/stati/">Все статьи</a>
+      <a href="/tema/">Темы</a>
+      <a href="/o-proekte/">О проекте</a>
+      <a href="/feed.xml">RSS</a>
+    </nav>
+  </div>
+  <div class="wrap foot__copy">© 2026 VPN Журнал</div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Что такое DPI простыми словами — VPN Журнал</title>
+<meta name="description" content="DPI — глубокий анализ трафика. Объясняем простыми словами, что это за технология, зачем её используют провайдеры, что она видит в зашифрованном трафике и как это связано с VPN.">
+<link rel="canonical" href="https://vpn-zhurnal.com/chto-takoe-dpi/">
+<meta name="theme-color" content="#f7f7f5">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Что такое DPI простыми словами">
+<meta property="og:description" content="DPI — глубокий анализ трафика. Объясняем простыми словами, что это за технология, зачем её используют провайдеры, что она видит в зашифрованном трафике и как это связано с VPN.">
+<meta property="og:url" content="https://vpn-zhurnal.com/chto-takoe-dpi/">
+<meta property="og:locale" content="ru_RU">
+
+<link rel="alternate" type="application/rss+xml" title="VPN Журнал" href="/feed.xml">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top__in">
+    <a class="logo" href="/">впн·журнал<span>.</span></a>
+    <nav class="nav">
+      <a href="/stati/">Статьи</a>
+      <a href="/tema/">Темы</a>
+      <a href="/o-proekte/">О проекте</a>
+      <a class="nav__cta" href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_chto-takoe-dpi">3 дня за 10 ₽</a>
+    </nav>
+  </div>
+</header>
+<main>
+
+
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Что такое DPI простыми словами","description":"DPI — глубокий анализ трафика. Объясняем простыми словами, что это за технология, зачем её используют провайдеры, что она видит в зашифрованном трафике и как это связано с VPN.","datePublished":"2026-11-28","dateModified":"2026-11-28","inLanguage":"ru","mainEntityOfPage":"https://vpn-zhurnal.com/chto-takoe-dpi/","author":{"@type":"Organization","name":"VPN Журнал","url":"https://vpn-zhurnal.com"},"publisher":{"@type":"Organization","name":"VPN Журнал","url":"https://vpn-zhurnal.com"}}</script>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Видит ли DPI содержимое зашифрованного трафика?","acceptedAnswer":{"@type":"Answer","text":"Нет. DPI может видеть служебные признаки соединения: объём, время, иногда тип протокола, но не содержимое, если оно зашифровано."}},{"@type":"Question","name":"Зачем провайдерам DPI?","acceptedAnswer":{"@type":"Answer","text":"Для управления нагрузкой на сеть, приоритизации трафика, защиты от атак и выполнения требований регуляторов."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://vpn-zhurnal.com/"},{"@type":"ListItem","position":2,"name":"VPN для начинающих","item":"https://vpn-zhurnal.com/tema/nachinayushim/"},{"@type":"ListItem","position":3,"name":"Что такое DPI простыми словами"}]}</script>
+<div class="wrap article-grid">
+  <article class="post">
+    <nav class="crumbs"><a href="/">Главная</a> / <a href="/tema/nachinayushim/">для начинающих</a></nav>
+    <div class="tags"><a href="/tema/nachinayushim/">#для начинающих</a></div>
+    <h1>Что такое DPI простыми словами</h1>
+    <div class="meta">28 ноября 2026 · 1 мин чтения</div>
+    
+    
+    <details class="toc" open><summary>Содержание</summary><ol><li><a href="#obychnaya-proverka-i-glubokaya">Обычная проверка и глубокая</a></li><li><a href="#zachem-provajdery-ispolzuyut-dpi">Зачем провайдеры используют DPI</a></li><li><a href="#kak-eto-svyazano-s-vpn">Как это связано с VPN</a></li><li><a href="#vazhno">Важно</a></li></ol></details>
+    
+    <div class="prose"><p>DPI (Deep Packet Inspection) — глубокий анализ трафика. Это оборудование у провайдера, которое смотрит не только на адрес получателя, но и на признаки самих данных, чтобы понять тип соединения. Провайдеры используют DPI для управления нагрузкой, защиты сети и выполнения требований регуляторов. Зашифрованное содержимое DPI не читает.</p>
+<blockquote>
+<p><strong>Коротко</strong></p>
+<ul>
+<li>DPI анализирует служебные признаки трафика.</li>
+<li>Содержимое зашифрованных данных он не видит.</li>
+<li>Используется для управления сетью и требований закона.</li>
+<li>Современные протоколы VPN похожи на обычный HTTPS.</li>
+</ul>
+</blockquote>
+<h2 id="obychnaya-proverka-i-glubokaya">Обычная проверка и глубокая</h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Обычная фильтрация</th>
+<th>DPI</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>На что смотрит</td>
+<td>Адрес и порт</td>
+<td>Адрес, порт, признаки протокола</td>
+</tr>
+<tr>
+<td>Что понимает</td>
+<td>Куда идут данные</td>
+<td>Какого типа соединение</td>
+</tr>
+<tr>
+<td>Видит содержимое HTTPS</td>
+<td>Нет</td>
+<td>Нет</td>
+</tr>
+</tbody>
+</table>
+<h2 id="zachem-provajdery-ispolzuyut-dpi">Зачем провайдеры используют DPI</h2>
+<ol>
+<li><strong>Управление нагрузкой.</strong> Например, приоритет звонкам перед загрузками.</li>
+<li><strong>Защита от атак.</strong> Распознавание вредоносного трафика.</li>
+<li><strong>Требования регуляторов.</strong> Выполнение решений государственных органов.</li>
+<li><strong>Тарифы.</strong> Например, безлимит на отдельные сервисы.</li>
+</ol>
+<h2 id="kak-eto-svyazano-s-vpn">Как это связано с VPN</h2>
+<p>Старые протоколы VPN имеют узнаваемые признаки, и DPI легко отличает их от обычного веб-трафика. Поэтому они нестабильно работают в некоторых сетях. Современные протоколы вроде VLESS с REALITY устроены так, что соединение похоже на обычное HTTPS-подключение к сайту, и работает стабильнее. Подробнее — в статьях <a href="/vless-reality/">«VLESS и REALITY»</a> и <a href="/vpn-protokoly/">«Протоколы VPN»</a>.</p>
+<h2 id="vazhno">Важно</h2>
+<p>Мы объясняем, как устроена технология, и не даём советов, как обходить ограничения сети. Соблюдайте законодательство своей страны.</p>
+<p>Mamba VPN работает на VLESS (REALITY, xHTTP, gRPC) для стабильного защищённого соединения.</p>
+<p><a href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_chto-takoe-dpi">Попробовать Mamba VPN — 3 дня за 10 ₽</a></p>
+</div>
+    
+    <section class="faq"><h2 id="voprosy">Частые вопросы</h2>
+      <details><summary>Видит ли DPI содержимое зашифрованного трафика?</summary><p>Нет. DPI может видеть служебные признаки соединения: объём, время, иногда тип протокола, но не содержимое, если оно зашифровано.</p></details><details><summary>Зачем провайдерам DPI?</summary><p>Для управления нагрузкой на сеть, приоритизации трафика, защиты от атак и выполнения требований регуляторов.</p></details>
+    </section>
+    
+    <aside class="promo">
+  <div class="promo__badge">выбор редакции</div>
+  <h2 class="promo__title">Mamba VPN: ключ для Happ за пару минут</h2>
+  <p>Подписка приходит в Telegram-боте @mamba_vpn_bot и добавляется в Happ одной ссылкой. VLESS Reality, 140+ серверов в 20+ странах, до 10 устройств на одну подписку.</p>
+  <ul class="promo__list">
+    <li>Пробный период — 3 дня за 10 ₽</li>
+    <li>Дальше 249 ₽ в месяц, можно отменить</li>
+    <li>Оплата: СБП, «Мир», USDT, Telegram Stars</li>
+  </ul>
+  <a class="btn btn--big" href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_chto-takoe-dpi">Попробовать Mamba VPN — 3 дня за 10 ₽</a>
+</aside>
+
+    
+    
+    <section class="rel"><h2 class="rel__h">Читайте также</h2>
+      <div class="cards cards--2"><article class="card">
+  <div class="tags"><a href="/tema/vybor/">#сравнение</a><a href="/tema/nachinayushim/">#для начинающих</a></div>
+  <h3><a href="/vpn-dlya-rossii/">VPN для России в 2026: что работает и как выбрать</a></h3>
+  <p>Какой VPN работает в России в 2026 году: почему старые протоколы работают нестабильно, что выбрать вместо них, как подключиться на телефоне и компьютере.</p>
+  <div class="meta">15 декабря 2026 · 2 мин</div>
+</article>
+<article class="card">
+  <div class="tags"><a href="/tema/happ/">#happ</a><a href="/tema/nachinayushim/">#для начинающих</a></div>
+  <h3><a href="/happ-konfigi/">Конфиги для Happ: форматы, импорт и где их взять</a></h3>
+  <p>Что такое конфиг для Happ, чем vless:// отличается от подписки и JSON, как импортировать конфиг из буфера, файла или QR-кода.</p>
+  <div class="meta">15 декабря 2026 · 2 мин</div>
+</article>
+<article class="card">
+  <div class="tags"><a href="/tema/happ/">#happ</a><a href="/tema/nachinayushim/">#для начинающих</a></div>
+  <h3><a href="/happ-kak-dobavit-klyuch/">Как добавить ключ в Happ: пошаговая инструкция</a></h3>
+  <p>Как добавить ключ или подписку в Happ на iPhone, Android, Windows и macOS: из буфера обмена, по QR-коду и по ссылке. С разбором ошибок импорта.</p>
+  <div class="meta">15 декабря 2026 · 2 мин</div>
+</article>
+<article class="card">
+  <div class="tags"><a href="/tema/happ/">#happ</a><a href="/tema/nachinayushim/">#для начинающих</a></div>
+  <h3><a href="/happ-oficialnyj/">Официальный Happ: как отличить оригинал от подделки</a></h3>
+  <p>Какой сайт у Happ официальный, как найти настоящее приложение в App Store и Google Play и по каким признакам распознать поддельный клиент.</p>
+  <div class="meta">15 декабря 2026 · 1 мин</div>
+</article>
+</div>
+    </section>
+    
+  </article>
+  <aside class="side">
+    <div class="side__box">
+      <div class="side__k">Пробный период</div>
+      <div class="side__v">3 дня за 10 ₽</div>
+      <p>Mamba VPN: ключ для Happ приходит в Telegram-боте @mamba_vpn_bot.</p>
+      <a class="btn" href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_chto-takoe-dpi">3 дня за 10 ₽</a>
+    </div>
+  </aside>
+</div>
+
+</main>
+<footer class="foot">
+  <div class="wrap foot__in">
+    <div>
+      <a class="logo logo--sm" href="/">впн·журнал<span>.</span></a>
+      <p>VPN, Happ и Telegram-боты простыми словами.</p>
+      <p class="muted">Сайт сотрудничает с Mamba VPN, ссылки на Mamba VPN партнёрские. Сайт не является официальным сайтом Happ, Telegram или других упомянутых сервисов. Используйте VPN в соответствии с законодательством вашей страны.</p>
+    </div>
+    <nav class="foot__nav">
+      <a href="/stati/">Все статьи</a>
+      <a href="/tema/">Темы</a>
+      <a href="/o-proekte/">О проекте</a>
+      <a href="/feed.xml">RSS</a>
+    </nav>
+  </div>
+  <div class="wrap foot__copy">© 2026 VPN Журнал</div>
+</footer>
+</body>
+</html>

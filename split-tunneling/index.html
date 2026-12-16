@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Раздельное туннелирование: VPN только для части приложений — VPN Журнал</title>
+<meta name="description" content="Что такое раздельное туннелирование (split tunneling), зачем оно нужно, как пустить банк и российские сайты напрямую, а остальное через VPN, и как настроить в Happ.">
+<link rel="canonical" href="https://vpn-zhurnal.com/split-tunneling/">
+<meta name="theme-color" content="#f7f7f5">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Раздельное туннелирование: VPN только для части приложений">
+<meta property="og:description" content="Что такое раздельное туннелирование (split tunneling), зачем оно нужно, как пустить банк и российские сайты напрямую, а остальное через VPN, и как настроить в Happ.">
+<meta property="og:url" content="https://vpn-zhurnal.com/split-tunneling/">
+<meta property="og:locale" content="ru_RU">
+
+<link rel="alternate" type="application/rss+xml" title="VPN Журнал" href="/feed.xml">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top__in">
+    <a class="logo" href="/">впн·журнал<span>.</span></a>
+    <nav class="nav">
+      <a href="/stati/">Статьи</a>
+      <a href="/tema/">Темы</a>
+      <a href="/o-proekte/">О проекте</a>
+      <a class="nav__cta" href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_split-tunneling">3 дня за 10 ₽</a>
+    </nav>
+  </div>
+</header>
+<main>
+
+
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Раздельное туннелирование: VPN только для части приложений","description":"Что такое раздельное туннелирование (split tunneling), зачем оно нужно, как пустить банк и российские сайты напрямую, а остальное через VPN, и как настроить в Happ.","datePublished":"2026-11-30","dateModified":"2026-11-30","inLanguage":"ru","mainEntityOfPage":"https://vpn-zhurnal.com/split-tunneling/","author":{"@type":"Organization","name":"VPN Журнал","url":"https://vpn-zhurnal.com"},"publisher":{"@type":"Organization","name":"VPN Журнал","url":"https://vpn-zhurnal.com"}}</script>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Что такое раздельное туннелирование?","acceptedAnswer":{"@type":"Answer","text":"Настройка, при которой через VPN идёт только часть трафика, а остальное — напрямую. Например, банк без VPN, а остальное через VPN."}},{"@type":"Question","name":"Это безопасно?","acceptedAnswer":{"@type":"Answer","text":"Да, если напрямую идут только доверенные сервисы. Трафик, который идёт мимо VPN, защищён так же, как без VPN."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://vpn-zhurnal.com/"},{"@type":"ListItem","position":2,"name":"Happ: ключи, установка, ошибки","item":"https://vpn-zhurnal.com/tema/happ/"},{"@type":"ListItem","position":3,"name":"Раздельное туннелирование: VPN только для части приложений"}]}</script>
+<div class="wrap article-grid">
+  <article class="post">
+    <nav class="crumbs"><a href="/">Главная</a> / <a href="/tema/happ/">happ</a></nav>
+    <div class="tags"><a href="/tema/happ/">#happ</a><a href="/tema/nachinayushim/">#для начинающих</a></div>
+    <h1>Раздельное туннелирование: VPN только для части приложений</h1>
+    <div class="meta">30 ноября 2026 · 1 мин чтения</div>
+    
+    
+    <details class="toc" open><summary>Содержание</summary><ol><li><a href="#dva-podhoda">Два подхода</a></li><li><a href="#zachem-nuzhno">Зачем нужно</a></li><li><a href="#kak-nastroit-v-happ">Как настроить в Happ</a></li><li><a href="#chastye-oshibki">Частые ошибки</a></li></ol></details>
+    
+    <div class="prose"><p>Раздельное туннелирование (split tunneling) — настройка, при которой через VPN идёт только часть трафика, а остальное напрямую. Самый частый сценарий: банк, Госуслуги и маркетплейсы работают без VPN, а всё остальное через VPN. Так не нужно постоянно включать и выключать VPN. В Happ это делается через маршрутизацию.</p>
+<blockquote>
+<p><strong>Коротко</strong></p>
+<ul>
+<li>Часть трафика через VPN, часть напрямую.</li>
+<li>Банк и российские сайты — напрямую.</li>
+<li>Не нужно включать и выключать VPN.</li>
+<li>В Happ — через маршрутизацию.</li>
+</ul>
+</blockquote>
+<h2 id="dva-podhoda">Два подхода</h2>
+<table>
+<thead>
+<tr>
+<th>Подход</th>
+<th>Как работает</th>
+<th>Когда удобно</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>По приложениям</td>
+<td>Выбираете приложения, которые идут мимо VPN</td>
+<td>Android</td>
+</tr>
+<tr>
+<td>По адресам</td>
+<td>Правила для сайтов и стран</td>
+<td>Все системы</td>
+</tr>
+</tbody>
+</table>
+<h2 id="zachem-nuzhno">Зачем нужно</h2>
+<ul>
+<li>Банки и Госуслуги не любят зарубежные IP: <a href="/vpn-i-bank/">подробнее</a>.</li>
+<li>Российские сайты быстрее напрямую.</li>
+<li>Меньше расход батареи и трафика.</li>
+<li>Игры можно пустить напрямую, чтобы снизить пинг.</li>
+</ul>
+<h2 id="kak-nastroit-v-happ">Как настроить в Happ</h2>
+<ol>
+<li>Откройте раздел маршрутизации.</li>
+<li>Выберите готовое правило, при котором российские адреса идут напрямую, если оно есть в вашей версии.</li>
+<li>На Android посмотрите настройку исключения приложений.</li>
+<li>Проверьте: откройте банк и сайт проверки IP.</li>
+</ol>
+<p>Пошагово — в статье <a href="/happ-marshrutizaciya/">«Маршрутизация в Happ»</a>.</p>
+<h2 id="chastye-oshibki">Частые ошибки</h2>
+<ul>
+<li>Исключили браузер целиком — весь веб пошёл мимо VPN.</li>
+<li>Включили Kill Switch и не добавили исключения — банк не работает: <a href="/kill-switch/">про Kill Switch</a>.</li>
+<li>Забыли обновить правила после обновления подписки.</li>
+</ul>
+<p><a href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_split-tunneling">Попробовать Mamba VPN — 3 дня за 10 ₽</a></p>
+</div>
+    
+    <section class="faq"><h2 id="voprosy">Частые вопросы</h2>
+      <details><summary>Что такое раздельное туннелирование?</summary><p>Настройка, при которой через VPN идёт только часть трафика, а остальное — напрямую. Например, банк без VPN, а остальное через VPN.</p></details><details><summary>Это безопасно?</summary><p>Да, если напрямую идут только доверенные сервисы. Трафик, который идёт мимо VPN, защищён так же, как без VPN.</p></details>
+    </section>
+    
+    <aside class="promo">
+  <div class="promo__badge">выбор редакции</div>
+  <h2 class="promo__title">Mamba VPN: ключ для Happ за пару минут</h2>
+  <p>Подписка приходит в Telegram-боте @mamba_vpn_bot и добавляется в Happ одной ссылкой. VLESS Reality, 140+ серверов в 20+ странах, до 10 устройств на одну подписку.</p>
+  <ul class="promo__list">
+    <li>Пробный период — 3 дня за 10 ₽</li>
+    <li>Дальше 249 ₽ в месяц, можно отменить</li>
+    <li>Оплата: СБП, «Мир», USDT, Telegram Stars</li>
+  </ul>
+  <a class="btn btn--big" href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_split-tunneling">Попробовать Mamba VPN — 3 дня за 10 ₽</a>
+</aside>
+
+    
+    
+    <section class="rel"><h2 class="rel__h">Читайте также</h2>
+      <div class="cards cards--2"><article class="card">
+  <div class="tags"><a href="/tema/happ/">#happ</a><a href="/tema/nachinayushim/">#для начинающих</a></div>
+  <h3><a href="/happ-konfigi/">Конфиги для Happ: форматы, импорт и где их взять</a></h3>
+  <p>Что такое конфиг для Happ, чем vless:// отличается от подписки и JSON, как импортировать конфиг из буфера, файла или QR-кода.</p>
+  <div class="meta">15 декабря 2026 · 2 мин</div>
+</article>
+<article class="card">
+  <div class="tags"><a href="/tema/happ/">#happ</a><a href="/tema/nachinayushim/">#для начинающих</a></div>
+  <h3><a href="/happ-kak-dobavit-klyuch/">Как добавить ключ в Happ: пошаговая инструкция</a></h3>
+  <p>Как добавить ключ или подписку в Happ на iPhone, Android, Windows и macOS: из буфера обмена, по QR-коду и по ссылке. С разбором ошибок импорта.</p>
+  <div class="meta">15 декабря 2026 · 2 мин</div>
+</article>
+<article class="card">
+  <div class="tags"><a href="/tema/happ/">#happ</a><a href="/tema/nachinayushim/">#для начинающих</a></div>
+  <h3><a href="/happ-oficialnyj/">Официальный Happ: как отличить оригинал от подделки</a></h3>
+  <p>Какой сайт у Happ официальный, как найти настоящее приложение в App Store и Google Play и по каким признакам распознать поддельный клиент.</p>
+  <div class="meta">15 декабря 2026 · 1 мин</div>
+</article>
+<article class="card">
+  <div class="tags"><a href="/tema/telegram-bot/">#vpn-бот</a><a href="/tema/happ/">#happ</a><a href="/tema/nachinayushim/">#для начинающих</a></div>
+  <h3><a href="/kak-podklyuchit-vpn-bot/">Как подключить VPN через Telegram-бота: пошагово за 2 минуты</a></h3>
+  <p>Пошаговая инструкция: как купить VPN в Telegram-боте, получить ссылку-подписку, добавить её в Happ на iPhone, Android или ПК и проверить, что всё работает.</p>
+  <div class="meta">15 декабря 2026 · 2 мин</div>
+</article>
+</div>
+    </section>
+    
+  </article>
+  <aside class="side">
+    <div class="side__box">
+      <div class="side__k">Пробный период</div>
+      <div class="side__v">3 дня за 10 ₽</div>
+      <p>Mamba VPN: ключ для Happ приходит в Telegram-боте @mamba_vpn_bot.</p>
+      <a class="btn" href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_split-tunneling">3 дня за 10 ₽</a>
+    </div>
+  </aside>
+</div>
+
+</main>
+<footer class="foot">
+  <div class="wrap foot__in">
+    <div>
+      <a class="logo logo--sm" href="/">впн·журнал<span>.</span></a>
+      <p>VPN, Happ и Telegram-боты простыми словами.</p>
+      <p class="muted">Сайт сотрудничает с Mamba VPN, ссылки на Mamba VPN партнёрские. Сайт не является официальным сайтом Happ, Telegram или других упомянутых сервисов. Используйте VPN в соответствии с законодательством вашей страны.</p>
+    </div>
+    <nav class="foot__nav">
+      <a href="/stati/">Все статьи</a>
+      <a href="/tema/">Темы</a>
+      <a href="/o-proekte/">О проекте</a>
+      <a href="/feed.xml">RSS</a>
+    </nav>
+  </div>
+  <div class="wrap foot__copy">© 2026 VPN Журнал</div>
+</footer>
+</body>
+</html>
