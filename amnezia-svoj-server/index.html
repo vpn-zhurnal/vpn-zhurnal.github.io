@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amnezia с GitHub: как поднять свой VPN-сервер пошагово — VPN Журнал</title>
+<meta name="description" content="Как развернуть свой VPN-сервер с Amnezia: где взять клиент на GitHub, какой VPS арендовать, как мастер настройки ставит протоколы и как раздать доступ семье. Пошагово для новичков.">
+<link rel="canonical" href="https://vpn-zhurnal.com/amnezia-svoj-server/">
+<meta name="theme-color" content="#f7f7f5">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Amnezia с GitHub: как поднять свой VPN-сервер пошагово">
+<meta property="og:description" content="Как развернуть свой VPN-сервер с Amnezia: где взять клиент на GitHub, какой VPS арендовать, как мастер настройки ставит протоколы и как раздать доступ семье. Пошагово для новичков.">
+<meta property="og:url" content="https://vpn-zhurnal.com/amnezia-svoj-server/">
+<meta property="og:locale" content="ru_RU">
+
+<link rel="alternate" type="application/rss+xml" title="VPN Журнал" href="/feed.xml">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top__in">
+    <a class="logo" href="/">впн·журнал<span>.</span></a>
+    <nav class="nav">
+      <a href="/stati/">Статьи</a>
+      <a href="/tema/">Темы</a>
+      <a href="/o-proekte/">О проекте</a>
+      <a class="nav__cta" href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_amnezia-svoj-server">3 дня за 10 ₽</a>
+    </nav>
+  </div>
+</header>
+<main>
+
+
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Amnezia с GitHub: как поднять свой VPN-сервер пошагово","description":"Как развернуть свой VPN-сервер с Amnezia: где взять клиент на GitHub, какой VPS арендовать, как мастер настройки ставит протоколы и как раздать доступ семье. Пошагово для новичков.","datePublished":"2026-11-20","dateModified":"2026-11-20","inLanguage":"ru","mainEntityOfPage":"https://vpn-zhurnal.com/amnezia-svoj-server/","author":{"@type":"Organization","name":"VPN Журнал","url":"https://vpn-zhurnal.com"},"publisher":{"@type":"Organization","name":"VPN Журнал","url":"https://vpn-zhurnal.com"}}</script>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Нужно ли уметь программировать для Amnezia?","acceptedAnswer":{"@type":"Answer","text":"Нет. Нужен VPS с Linux и доступ по SSH, остальное клиент настроит сам."}},{"@type":"Question","name":"Сколько стоит свой сервер?","acceptedAnswer":{"@type":"Answer","text":"Аренда простого VPS обычно от нескольких сотен рублей в месяц."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://vpn-zhurnal.com/"},{"@type":"ListItem","position":2,"name":"VPN на компьютере","item":"https://vpn-zhurnal.com/tema/pk/"},{"@type":"ListItem","position":3,"name":"Amnezia с GitHub: как поднять свой VPN-сервер пошагово"}]}</script>
+<div class="wrap article-grid">
+  <article class="post">
+    <nav class="crumbs"><a href="/">Главная</a> / <a href="/tema/pk/">пк</a></nav>
+    <div class="tags"><a href="/tema/pk/">#пк</a><a href="/tema/nachinayushim/">#для начинающих</a></div>
+    <h1>Amnezia с GitHub: как поднять свой VPN-сервер пошагово</h1>
+    <div class="meta">20 ноября 2026 · 1 мин чтения</div>
+    
+    
+    <details class="toc" open><summary>Содержание</summary><ol><li><a href="#chto-ponadobitsya">Что понадобится</a></li><li><a href="#poshagovo">Пошагово</a></li><li><a href="#minusy-svoego-servera">Минусы своего сервера</a></li></ol></details>
+    
+    <div class="prose"><p>Amnezia позволяет поднять свой VPN-сервер без программирования: клиент сам подключается к арендованному VPS по SSH и устанавливает нужные протоколы. Клиент берётся с официального сайта или со страницы релизов на GitHub, сервер — у любого хостинга с Linux. Доступ к своему серверу можно раздать семье через приложение.</p>
+<blockquote>
+<p><strong>Коротко</strong></p>
+<ul>
+<li>Клиент — сайт или GitHub Releases.</li>
+<li>Нужен VPS с Linux и доступом по SSH.</li>
+<li>Мастер настройки всё сделает сам.</li>
+<li>Доступ можно раздать другим.</li>
+</ul>
+</blockquote>
+<h2 id="chto-ponadobitsya">Что понадобится</h2>
+<table>
+<thead>
+<tr>
+<th>Что</th>
+<th>Где взять</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Клиент AmneziaVPN</td>
+<td>Официальный сайт или GitHub</td>
+</tr>
+<tr>
+<td>VPS</td>
+<td>Любой хостинг, Ubuntu или Debian</td>
+</tr>
+<tr>
+<td>IP, логин, пароль</td>
+<td>Письмо от хостинга</td>
+</tr>
+</tbody>
+</table>
+<h2 id="poshagovo">Пошагово</h2>
+<ol>
+<li>Арендуйте VPS в нужной стране.</li>
+<li>Установите клиент Amnezia.</li>
+<li>Выберите «Свой сервер», введите IP, логин и пароль.</li>
+<li>Выберите протокол (AmneziaWG или XRay) и дождитесь установки.</li>
+<li>Подключитесь и поделитесь доступом через «Поделиться».</li>
+</ol>
+<h2 id="minusy-svoego-servera">Минусы своего сервера</h2>
+<p>Одна страна, вы сами отвечаете за обновления, если адрес сервера заблокируют — нужно арендовать новый. Подробнее — <a href="/svoj-vpn-na-vps/">«Свой VPN на VPS»</a> и <a href="/lichnyj-vpn/">«Личный VPN»</a>.</p>
+<p>Если нужен VPN, который просто работает, попробуйте Mamba VPN: ключ приходит в боте @mamba_vpn_bot, подключение — в Happ за пару минут, оплата через СБП, «Мир», USDT или Telegram Stars.</p>
+<p><a href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_amnezia-svoj-server">Mamba VPN: пробный период 3 дня за 10 ₽</a></p>
+</div>
+    
+    <section class="faq"><h2 id="voprosy">Частые вопросы</h2>
+      <details><summary>Нужно ли уметь программировать для Amnezia?</summary><p>Нет. Нужен VPS с Linux и доступ по SSH, остальное клиент настроит сам.</p></details><details><summary>Сколько стоит свой сервер?</summary><p>Аренда простого VPS обычно от нескольких сотен рублей в месяц.</p></details>
+    </section>
+    
+    <aside class="promo">
+  <div class="promo__badge">выбор редакции</div>
+  <h2 class="promo__title">Mamba VPN: ключ для Happ за пару минут</h2>
+  <p>Подписка приходит в Telegram-боте @mamba_vpn_bot и добавляется в Happ одной ссылкой. VLESS Reality, 140+ серверов в 20+ странах, до 10 устройств на одну подписку.</p>
+  <ul class="promo__list">
+    <li>Пробный период — 3 дня за 10 ₽</li>
+    <li>Дальше 249 ₽ в месяц, можно отменить</li>
+    <li>Оплата: СБП, «Мир», USDT, Telegram Stars</li>
+  </ul>
+  <a class="btn btn--big" href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_amnezia-svoj-server">Попробовать Mamba VPN — 3 дня за 10 ₽</a>
+</aside>
+
+    
+    
+    <section class="rel"><h2 class="rel__h">Читайте также</h2>
+      <div class="cards cards--2"><article class="card">
+  <div class="tags"><a href="/tema/pk/">#пк</a><a href="/tema/nachinayushim/">#для начинающих</a></div>
+  <h3><a href="/svoj-vpn-na-vps/">Свой VPN на VPS: как сделать самому и сколько это стоит</a></h3>
+  <p>Как сделать свой VPN на арендованном VPS: выбор хостинга и страны, установка через готовые панели или Amnezia, протоколы, стоимость в месяц и минусы по сравнению с подпиской.</p>
+  <div class="meta">17 декабря 2026 · 1 мин</div>
+</article>
+<article class="card">
+  <div class="tags"><a href="/tema/nachinayushim/">#для начинающих</a><a href="/tema/pk/">#пк</a></div>
+  <h3><a href="/vpn-dlya-raboty/">VPN для удалённой работы: корпоративный и личный</a></h3>
+  <p>Чем корпоративный VPN отличается от личного, можно ли пользоваться обоими, почему они конфликтуют и как настроить работу из дома и в поездках.</p>
+  <div class="meta">15 декабря 2026 · 1 мин</div>
+</article>
+<article class="card">
+  <div class="tags"><a href="/tema/nachinayushim/">#для начинающих</a><a href="/tema/pk/">#пк</a></div>
+  <h3><a href="/utechka-dns/">Утечка DNS: что это и как её исправить</a></h3>
+  <p>Что такое утечка DNS при VPN, чем она опасна, как проверить и как исправить: DNS в клиенте Happ, режим TUN, настройки браузера и системы.</p>
+  <div class="meta">15 декабря 2026 · 1 мин</div>
+</article>
+<article class="card">
+  <div class="tags"><a href="/tema/pk/">#пк</a><a href="/tema/nachinayushim/">#для начинающих</a></div>
+  <h3><a href="/vpn-i-antivirus/">VPN и антивирус: можно ли вместе</a></h3>
+  <p>Можно ли пользоваться VPN и антивирусом одновременно, почему антивирус иногда блокирует VPN, как настроить исключения и почему одно не заменяет другое.</p>
+  <div class="meta">9 декабря 2026 · 1 мин</div>
+</article>
+</div>
+    </section>
+    
+  </article>
+  <aside class="side">
+    <div class="side__box">
+      <div class="side__k">Пробный период</div>
+      <div class="side__v">3 дня за 10 ₽</div>
+      <p>Mamba VPN: ключ для Happ приходит в Telegram-боте @mamba_vpn_bot.</p>
+      <a class="btn" href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_amnezia-svoj-server">3 дня за 10 ₽</a>
+    </div>
+  </aside>
+</div>
+
+</main>
+<footer class="foot">
+  <div class="wrap foot__in">
+    <div>
+      <a class="logo logo--sm" href="/">впн·журнал<span>.</span></a>
+      <p>VPN, Happ и Telegram-боты простыми словами.</p>
+      <p class="muted">Сайт сотрудничает с Mamba VPN, ссылки на Mamba VPN партнёрские. Сайт не является официальным сайтом Happ, Telegram или других упомянутых сервисов. Используйте VPN в соответствии с законодательством вашей страны.</p>
+    </div>
+    <nav class="foot__nav">
+      <a href="/stati/">Все статьи</a>
+      <a href="/tema/">Темы</a>
+      <a href="/o-proekte/">О проекте</a>
+      <a href="/feed.xml">RSS</a>
+    </nav>
+  </div>
+  <div class="wrap foot__copy">© 2026 VPN Журнал</div>
+</footer>
+</body>
+</html>

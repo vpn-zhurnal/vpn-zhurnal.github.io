@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VPN через VPN: зачем нужен двойной туннель и когда он мешает — VPN Журнал</title>
+<meta name="description" content="Что такое двойной VPN (VPN через VPN, multi-hop): трафик идёт через два сервера подряд. Когда это повышает приватность, почему падает скорость и как настроить цепочку.">
+<link rel="canonical" href="https://vpn-zhurnal.com/vpn-cherez-vpn/">
+<meta name="theme-color" content="#f7f7f5">
+<meta property="og:type" content="article">
+<meta property="og:title" content="VPN через VPN: зачем нужен двойной туннель и когда он мешает">
+<meta property="og:description" content="Что такое двойной VPN (VPN через VPN, multi-hop): трафик идёт через два сервера подряд. Когда это повышает приватность, почему падает скорость и как настроить цепочку.">
+<meta property="og:url" content="https://vpn-zhurnal.com/vpn-cherez-vpn/">
+<meta property="og:locale" content="ru_RU">
+
+<link rel="alternate" type="application/rss+xml" title="VPN Журнал" href="/feed.xml">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top__in">
+    <a class="logo" href="/">впн·журнал<span>.</span></a>
+    <nav class="nav">
+      <a href="/stati/">Статьи</a>
+      <a href="/tema/">Темы</a>
+      <a href="/o-proekte/">О проекте</a>
+      <a class="nav__cta" href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_vpn-cherez-vpn">3 дня за 10 ₽</a>
+    </nav>
+  </div>
+</header>
+<main>
+
+
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"VPN через VPN: зачем нужен двойной туннель и когда он мешает","description":"Что такое двойной VPN (VPN через VPN, multi-hop): трафик идёт через два сервера подряд. Когда это повышает приватность, почему падает скорость и как настроить цепочку.","datePublished":"2026-12-17","dateModified":"2026-12-17","inLanguage":"ru","mainEntityOfPage":"https://vpn-zhurnal.com/vpn-cherez-vpn/","author":{"@type":"Organization","name":"VPN Журнал","url":"https://vpn-zhurnal.com"},"publisher":{"@type":"Organization","name":"VPN Журнал","url":"https://vpn-zhurnal.com"}}</script>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Что такое двойной VPN?","acceptedAnswer":{"@type":"Answer","text":"Трафик проходит через два VPN-сервера подряд: первый знает ваш IP, второй — сайт, но ни один не знает обоих."}},{"@type":"Question","name":"Двойной VPN медленнее?","acceptedAnswer":{"@type":"Answer","text":"Да, задержка и потери скорости заметно больше, чем у одного сервера."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://vpn-zhurnal.com/"},{"@type":"ListItem","position":2,"name":"VPN для начинающих","item":"https://vpn-zhurnal.com/tema/nachinayushim/"},{"@type":"ListItem","position":3,"name":"VPN через VPN: зачем нужен двойной туннель и когда он мешает"}]}</script>
+<div class="wrap article-grid">
+  <article class="post">
+    <nav class="crumbs"><a href="/">Главная</a> / <a href="/tema/nachinayushim/">для начинающих</a></nav>
+    <div class="tags"><a href="/tema/nachinayushim/">#для начинающих</a></div>
+    <h1>VPN через VPN: зачем нужен двойной туннель и когда он мешает</h1>
+    <div class="meta">17 декабря 2026 · 1 мин чтения</div>
+    
+    
+    <details class="toc" open><summary>Содержание</summary><ol><li><a href="#odin-vpn-i-dvojnoj">Один VPN и двойной</a></li><li><a href="#kogda-nuzhen">Когда нужен</a></li><li><a href="#kak-nastroit">Как настроить</a></li></ol></details>
+    
+    <div class="prose"><p>VPN через VPN, или двойной VPN, — это цепочка из двух серверов: трафик сначала идёт на первый, потом на второй и только потом в интернет. Первый сервер видит ваш IP, но не знает, куда вы идёте; второй видит сайт, но не знает вас. Это повышает приватность, но заметно снижает скорость и увеличивает пинг. Для повседневных задач обычно не нужно.</p>
+<blockquote>
+<p><strong>Коротко</strong></p>
+<ul>
+<li>Два сервера подряд.</li>
+<li>Приватность выше.</li>
+<li>Скорость ниже, пинг выше.</li>
+<li>Для обычных задач избыточно.</li>
+</ul>
+</blockquote>
+<h2 id="odin-vpn-i-dvojnoj">Один VPN и двойной</h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Один сервер</th>
+<th>Двойной</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Скорость</td>
+<td>Выше</td>
+<td>Ниже</td>
+</tr>
+<tr>
+<td>Пинг</td>
+<td>Ниже</td>
+<td>Заметно выше</td>
+</tr>
+<tr>
+<td>Приватность</td>
+<td>Хорошая</td>
+<td>Выше</td>
+</tr>
+<tr>
+<td>Настройка</td>
+<td>Простая</td>
+<td>Сложнее</td>
+</tr>
+</tbody>
+</table>
+<h2 id="kogda-nuzhen">Когда нужен</h2>
+<ul>
+<li>журналистика, работа с чувствительными данными;</li>
+<li>когда первый сервер нужен в одной стране, а выход — в другой.</li>
+</ul>
+<h2 id="kak-nastroit">Как настроить</h2>
+<p>У некоторых сервисов есть готовые «цепочки». В клиентах на базе Xray это настраивается через исходящие подключения. Не путайте с запуском двух VPN-приложений одновременно — так не работает: <a href="/neskolko-vpn/">«Два VPN одновременно»</a>.</p>
+<p>Mamba VPN — наш выбор: подписка в Telegram-боте @mamba_vpn_bot, подключение через бесплатный Happ, VLESS (REALITY, xHTTP, gRPC), 140+ серверов в 20+ странах.</p>
+<p><a href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_vpn-cherez-vpn">Попробовать Mamba VPN — 3 дня за 10 ₽</a></p>
+</div>
+    
+    <section class="faq"><h2 id="voprosy">Частые вопросы</h2>
+      <details><summary>Что такое двойной VPN?</summary><p>Трафик проходит через два VPN-сервера подряд: первый знает ваш IP, второй — сайт, но ни один не знает обоих.</p></details><details><summary>Двойной VPN медленнее?</summary><p>Да, задержка и потери скорости заметно больше, чем у одного сервера.</p></details>
+    </section>
+    
+    <aside class="promo">
+  <div class="promo__badge">выбор редакции</div>
+  <h2 class="promo__title">Mamba VPN: ключ для Happ за пару минут</h2>
+  <p>Подписка приходит в Telegram-боте @mamba_vpn_bot и добавляется в Happ одной ссылкой. VLESS Reality, 140+ серверов в 20+ странах, до 10 устройств на одну подписку.</p>
+  <ul class="promo__list">
+    <li>Пробный период — 3 дня за 10 ₽</li>
+    <li>Дальше 249 ₽ в месяц, можно отменить</li>
+    <li>Оплата: СБП, «Мир», USDT, Telegram Stars</li>
+  </ul>
+  <a class="btn btn--big" href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_vpn-cherez-vpn">Попробовать Mamba VPN — 3 дня за 10 ₽</a>
+</aside>
+
+    
+    
+    <section class="rel"><h2 class="rel__h">Читайте также</h2>
+      <div class="cards cards--2"><article class="card">
+  <div class="tags"><a href="/tema/pk/">#пк</a><a href="/tema/nachinayushim/">#для начинающих</a></div>
+  <h3><a href="/svoj-vpn-na-vps/">Свой VPN на VPS: как сделать самому и сколько это стоит</a></h3>
+  <p>Как сделать свой VPN на арендованном VPS: выбор хостинга и страны, установка через готовые панели или Amnezia, протоколы, стоимость в месяц и минусы по сравнению с подпиской.</p>
+  <div class="meta">17 декабря 2026 · 1 мин</div>
+</article>
+<article class="card">
+  <div class="tags"><a href="/tema/nachinayushim/">#для начинающих</a><a href="/tema/happ/">#happ</a></div>
+  <h3><a href="/vpn-ne-podklyuchaetsya/">VPN не подключается: бесконечное «подключение» и что делать</a></h3>
+  <p>Почему VPN висит на «подключении» и не подключается: сервер недоступен, неверное время, устаревший ключ, мешает экономия батареи. Пошаговое решение для Happ и других клиентов.</p>
+  <div class="meta">16 декабря 2026 · 1 мин</div>
+</article>
+<article class="card">
+  <div class="tags"><a href="/tema/vybor/">#сравнение</a><a href="/tema/nachinayushim/">#для начинающих</a></div>
+  <h3><a href="/vpn-dlya-rossii/">VPN для России в 2026: что работает и как выбрать</a></h3>
+  <p>Какой VPN работает в России в 2026 году: почему старые протоколы работают нестабильно, что выбрать вместо них, как подключиться на телефоне и компьютере.</p>
+  <div class="meta">15 декабря 2026 · 2 мин</div>
+</article>
+<article class="card">
+  <div class="tags"><a href="/tema/happ/">#happ</a><a href="/tema/nachinayushim/">#для начинающих</a></div>
+  <h3><a href="/happ-konfigi/">Конфиги для Happ: форматы, импорт и где их взять</a></h3>
+  <p>Что такое конфиг для Happ, чем vless:// отличается от подписки и JSON, как импортировать конфиг из буфера, файла или QR-кода.</p>
+  <div class="meta">15 декабря 2026 · 2 мин</div>
+</article>
+</div>
+    </section>
+    
+  </article>
+  <aside class="side">
+    <div class="side__box">
+      <div class="side__k">Пробный период</div>
+      <div class="side__v">3 дня за 10 ₽</div>
+      <p>Mamba VPN: ключ для Happ приходит в Telegram-боте @mamba_vpn_bot.</p>
+      <a class="btn" href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_vpn-cherez-vpn">3 дня за 10 ₽</a>
+    </div>
+  </aside>
+</div>
+
+</main>
+<footer class="foot">
+  <div class="wrap foot__in">
+    <div>
+      <a class="logo logo--sm" href="/">впн·журнал<span>.</span></a>
+      <p>VPN, Happ и Telegram-боты простыми словами.</p>
+      <p class="muted">Сайт сотрудничает с Mamba VPN, ссылки на Mamba VPN партнёрские. Сайт не является официальным сайтом Happ, Telegram или других упомянутых сервисов. Используйте VPN в соответствии с законодательством вашей страны.</p>
+    </div>
+    <nav class="foot__nav">
+      <a href="/stati/">Все статьи</a>
+      <a href="/tema/">Темы</a>
+      <a href="/o-proekte/">О проекте</a>
+      <a href="/feed.xml">RSS</a>
+    </nav>
+  </div>
+  <div class="wrap foot__copy">© 2026 VPN Журнал</div>
+</footer>
+</body>
+</html>

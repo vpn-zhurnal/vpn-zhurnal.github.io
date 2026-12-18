@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VPN на OpenWrt: какие протоколы поддерживаются и с чего начать — VPN Журнал</title>
+<meta name="description" content="OpenWrt — открытая прошивка для роутеров, на которой работают WireGuard, OpenVPN и пакеты с Xray и sing-box для VLESS. Как понять, подходит ли ваш роутер, и как подключить всю сеть к VPN.">
+<link rel="canonical" href="https://vpn-zhurnal.com/vpn-openwrt/">
+<meta name="theme-color" content="#f7f7f5">
+<meta property="og:type" content="article">
+<meta property="og:title" content="VPN на OpenWrt: какие протоколы поддерживаются и с чего начать">
+<meta property="og:description" content="OpenWrt — открытая прошивка для роутеров, на которой работают WireGuard, OpenVPN и пакеты с Xray и sing-box для VLESS. Как понять, подходит ли ваш роутер, и как подключить всю сеть к VPN.">
+<meta property="og:url" content="https://vpn-zhurnal.com/vpn-openwrt/">
+<meta property="og:locale" content="ru_RU">
+
+<link rel="alternate" type="application/rss+xml" title="VPN Журнал" href="/feed.xml">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top__in">
+    <a class="logo" href="/">впн·журнал<span>.</span></a>
+    <nav class="nav">
+      <a href="/stati/">Статьи</a>
+      <a href="/tema/">Темы</a>
+      <a href="/o-proekte/">О проекте</a>
+      <a class="nav__cta" href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_vpn-openwrt">3 дня за 10 ₽</a>
+    </nav>
+  </div>
+</header>
+<main>
+
+
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"VPN на OpenWrt: какие протоколы поддерживаются и с чего начать","description":"OpenWrt — открытая прошивка для роутеров, на которой работают WireGuard, OpenVPN и пакеты с Xray и sing-box для VLESS. Как понять, подходит ли ваш роутер, и как подключить всю сеть к VPN.","datePublished":"2026-12-17","dateModified":"2026-12-17","inLanguage":"ru","mainEntityOfPage":"https://vpn-zhurnal.com/vpn-openwrt/","author":{"@type":"Organization","name":"VPN Журнал","url":"https://vpn-zhurnal.com"},"publisher":{"@type":"Organization","name":"VPN Журнал","url":"https://vpn-zhurnal.com"}}</script>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Что такое OpenWrt?","acceptedAnswer":{"@type":"Answer","text":"Открытая прошивка на основе Linux для роутеров, которая позволяет ставить дополнительные пакеты."}},{"@type":"Question","name":"Можно ли поставить VLESS на OpenWrt?","acceptedAnswer":{"@type":"Answer","text":"Да, через пакеты с Xray или sing-box, если хватает памяти роутера."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://vpn-zhurnal.com/"},{"@type":"ListItem","position":2,"name":"VPN на компьютере","item":"https://vpn-zhurnal.com/tema/pk/"},{"@type":"ListItem","position":3,"name":"VPN на OpenWrt: какие протоколы поддерживаются и с чего начать"}]}</script>
+<div class="wrap article-grid">
+  <article class="post">
+    <nav class="crumbs"><a href="/">Главная</a> / <a href="/tema/pk/">пк</a></nav>
+    <div class="tags"><a href="/tema/pk/">#пк</a></div>
+    <h1>VPN на OpenWrt: какие протоколы поддерживаются и с чего начать</h1>
+    <div class="meta">17 декабря 2026 · 1 мин чтения</div>
+    
+    
+    <details class="toc" open><summary>Содержание</summary><ol><li><a href="#podhodit-li-router">Подходит ли роутер</a></li><li><a href="#protokoly">Протоколы</a></li><li><a href="#riski">Риски</a></li></ol></details>
+    
+    <div class="prose"><p>OpenWrt — открытая прошивка на основе Linux, которую можно поставить на многие роутеры вместо заводской. Она поддерживает WireGuard и OpenVPN из коробки, а через пакеты — Xray и sing-box для VLESS Reality. Так весь дом можно подключить к современному VPN. Главное ограничение — память роутера: для Xray нужна модель посильнее.</p>
+<blockquote>
+<p><strong>Коротко</strong></p>
+<ul>
+<li>Открытая прошивка для роутеров.</li>
+<li>WireGuard и OpenVPN из коробки.</li>
+<li>VLESS — через Xray или sing-box.</li>
+<li>Нужен роутер с запасом памяти.</li>
+</ul>
+</blockquote>
+<h2 id="podhodit-li-router">Подходит ли роутер</h2>
+<ol>
+<li>Найдите модель в таблице поддерживаемых устройств на сайте OpenWrt.</li>
+<li>Проверьте объём флеш-памяти и ОЗУ.</li>
+<li>Сохраните резервную копию заводской прошивки.</li>
+</ol>
+<h2 id="protokoly">Протоколы</h2>
+<table>
+<thead>
+<tr>
+<th>Протокол</th>
+<th>Как ставится</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>WireGuard</td>
+<td>Пакет luci-proto-wireguard</td>
+</tr>
+<tr>
+<td>OpenVPN</td>
+<td>Пакет openvpn</td>
+</tr>
+<tr>
+<td>VLESS Reality</td>
+<td>Пакеты с Xray или sing-box</td>
+</tr>
+</tbody>
+</table>
+<h2 id="riski">Риски</h2>
+<p>Неправильная прошивка может вывести роутер из строя, а гарантия производителя пропадает. Если не уверены — ставьте клиент на устройства. Связанное — <a href="/vpn-na-routere/">«VPN на роутере»</a>, <a href="/xray/">«Xray»</a>.</p>
+<p>Выбор редакции — Mamba VPN: современный протокол VLESS Reality, 140+ серверов, одна подписка на всю семью (до 10 устройств). После пробного периода — от 249 ₽ в месяц.</p>
+<p><a href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_vpn-openwrt">Проверить Mamba VPN — 3 дня за 10 ₽</a></p>
+</div>
+    
+    <section class="faq"><h2 id="voprosy">Частые вопросы</h2>
+      <details><summary>Что такое OpenWrt?</summary><p>Открытая прошивка на основе Linux для роутеров, которая позволяет ставить дополнительные пакеты.</p></details><details><summary>Можно ли поставить VLESS на OpenWrt?</summary><p>Да, через пакеты с Xray или sing-box, если хватает памяти роутера.</p></details>
+    </section>
+    
+    <aside class="promo">
+  <div class="promo__badge">выбор редакции</div>
+  <h2 class="promo__title">Mamba VPN: ключ для Happ за пару минут</h2>
+  <p>Подписка приходит в Telegram-боте @mamba_vpn_bot и добавляется в Happ одной ссылкой. VLESS Reality, 140+ серверов в 20+ странах, до 10 устройств на одну подписку.</p>
+  <ul class="promo__list">
+    <li>Пробный период — 3 дня за 10 ₽</li>
+    <li>Дальше 249 ₽ в месяц, можно отменить</li>
+    <li>Оплата: СБП, «Мир», USDT, Telegram Stars</li>
+  </ul>
+  <a class="btn btn--big" href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_vpn-openwrt">Попробовать Mamba VPN — 3 дня за 10 ₽</a>
+</aside>
+
+    
+    
+    <section class="rel"><h2 class="rel__h">Читайте также</h2>
+      <div class="cards cards--2"><article class="card">
+  <div class="tags"><a href="/tema/pk/">#пк</a><a href="/tema/nachinayushim/">#для начинающих</a></div>
+  <h3><a href="/svoj-vpn-na-vps/">Свой VPN на VPS: как сделать самому и сколько это стоит</a></h3>
+  <p>Как сделать свой VPN на арендованном VPS: выбор хостинга и страны, установка через готовые панели или Amnezia, протоколы, стоимость в месяц и минусы по сравнению с подпиской.</p>
+  <div class="meta">17 декабря 2026 · 1 мин</div>
+</article>
+<article class="card">
+  <div class="tags"><a href="/tema/pk/">#пк</a></div>
+  <h3><a href="/vpn-mikrotik/">VPN на MikroTik: варианты настройки для дома и офиса</a></h3>
+  <p>Какие VPN умеют роутеры MikroTik на RouterOS: L2TP/IPsec, IKEv2, OpenVPN, WireGuard, SSTP. Для чего каждый подходит — офис, дом, клиент на внешний сервер — и где искать готовые инструкции.</p>
+  <div class="meta">16 декабря 2026 · 1 мин</div>
+</article>
+<article class="card">
+  <div class="tags"><a href="/tema/happ/">#happ</a><a href="/tema/pk/">#пк</a></div>
+  <h3><a href="/happ-na-pk/">Happ на ПК: как установить и настроить на Windows</a></h3>
+  <p>Пошаговая установка Happ на компьютер с Windows: где скачать, как добавить подписку, включить системный прокси или TUN-режим и что делать, если не подключается.</p>
+  <div class="meta">15 декабря 2026 · 2 мин</div>
+</article>
+<article class="card">
+  <div class="tags"><a href="/tema/happ/">#happ</a><a href="/tema/pk/">#пк</a></div>
+  <h3><a href="/happ-windows-oshibki/">Happ на Windows не подключается: причины и решения</a></h3>
+  <p>Почему Happ на Windows не подключается или подключается без интернета: антивирус, другие VPN, режим TUN, время на компьютере, истёкшая подписка. Пошаговые решения.</p>
+  <div class="meta">15 декабря 2026 · 2 мин</div>
+</article>
+</div>
+    </section>
+    
+  </article>
+  <aside class="side">
+    <div class="side__box">
+      <div class="side__k">Пробный период</div>
+      <div class="side__v">3 дня за 10 ₽</div>
+      <p>Mamba VPN: ключ для Happ приходит в Telegram-боте @mamba_vpn_bot.</p>
+      <a class="btn" href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_vpn-openwrt">3 дня за 10 ₽</a>
+    </div>
+  </aside>
+</div>
+
+</main>
+<footer class="foot">
+  <div class="wrap foot__in">
+    <div>
+      <a class="logo logo--sm" href="/">впн·журнал<span>.</span></a>
+      <p>VPN, Happ и Telegram-боты простыми словами.</p>
+      <p class="muted">Сайт сотрудничает с Mamba VPN, ссылки на Mamba VPN партнёрские. Сайт не является официальным сайтом Happ, Telegram или других упомянутых сервисов. Используйте VPN в соответствии с законодательством вашей страны.</p>
+    </div>
+    <nav class="foot__nav">
+      <a href="/stati/">Все статьи</a>
+      <a href="/tema/">Темы</a>
+      <a href="/o-proekte/">О проекте</a>
+      <a href="/feed.xml">RSS</a>
+    </nav>
+  </div>
+  <div class="wrap foot__copy">© 2026 VPN Журнал</div>
+</footer>
+</body>
+</html>

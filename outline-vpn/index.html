@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Outline VPN: как работает и почему в России он нестабилен — VPN Журнал</title>
+<meta name="description" content="Что такое Outline VPN: проект Jigsaw на протоколе Shadowsocks, свой сервер через Outline Manager, ключи ss://. Почему в 2026 году в российских сетях он работает нестабильно и что выбрать вместо.">
+<link rel="canonical" href="https://vpn-zhurnal.com/outline-vpn/">
+<meta name="theme-color" content="#f7f7f5">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Outline VPN: как работает и почему в России он нестабилен">
+<meta property="og:description" content="Что такое Outline VPN: проект Jigsaw на протоколе Shadowsocks, свой сервер через Outline Manager, ключи ss://. Почему в 2026 году в российских сетях он работает нестабильно и что выбрать вместо.">
+<meta property="og:url" content="https://vpn-zhurnal.com/outline-vpn/">
+<meta property="og:locale" content="ru_RU">
+
+<link rel="alternate" type="application/rss+xml" title="VPN Журнал" href="/feed.xml">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top__in">
+    <a class="logo" href="/">впн·журнал<span>.</span></a>
+    <nav class="nav">
+      <a href="/stati/">Статьи</a>
+      <a href="/tema/">Темы</a>
+      <a href="/o-proekte/">О проекте</a>
+      <a class="nav__cta" href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_outline-vpn">3 дня за 10 ₽</a>
+    </nav>
+  </div>
+</header>
+<main>
+
+
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Outline VPN: как работает и почему в России он нестабилен","description":"Что такое Outline VPN: проект Jigsaw на протоколе Shadowsocks, свой сервер через Outline Manager, ключи ss://. Почему в 2026 году в российских сетях он работает нестабильно и что выбрать вместо.","datePublished":"2026-12-05","dateModified":"2026-12-05","inLanguage":"ru","mainEntityOfPage":"https://vpn-zhurnal.com/outline-vpn/","author":{"@type":"Organization","name":"VPN Журнал","url":"https://vpn-zhurnal.com"},"publisher":{"@type":"Organization","name":"VPN Журнал","url":"https://vpn-zhurnal.com"}}</script>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Кто сделал Outline?","acceptedAnswer":{"@type":"Answer","text":"Проект Jigsaw, подразделение Google. Код открыт."}},{"@type":"Question","name":"Почему Outline перестал работать?","acceptedAnswer":{"@type":"Answer","text":"Shadowsocks научились распознавать, поэтому в ряде сетей соединение нестабильно."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://vpn-zhurnal.com/"},{"@type":"ListItem","position":2,"name":"VPN для начинающих","item":"https://vpn-zhurnal.com/tema/nachinayushim/"},{"@type":"ListItem","position":3,"name":"Outline VPN: как работает и почему в России он нестабилен"}]}</script>
+<div class="wrap article-grid">
+  <article class="post">
+    <nav class="crumbs"><a href="/">Главная</a> / <a href="/tema/nachinayushim/">для начинающих</a></nav>
+    <div class="tags"><a href="/tema/nachinayushim/">#для начинающих</a><a href="/tema/pk/">#пк</a></div>
+    <h1>Outline VPN: как работает и почему в России он нестабилен</h1>
+    <div class="meta">5 декабря 2026 · 1 мин чтения</div>
+    
+    
+    <details class="toc" open><summary>Содержание</summary><ol><li><a href="#kak-ustroen">Как устроен</a></li><li><a href="#pochemu-nestabilen">Почему нестабилен</a></li><li><a href="#chto-vmesto">Что вместо</a></li></ol></details>
+    
+    <div class="prose"><p>Outline — проект Jigsaw (подразделение Google) для быстрого создания своего VPN-сервера. Он состоит из Outline Manager для владельца сервера и клиента Outline для пользователей, а работает на протоколе Shadowsocks. Ключи выглядят как ss://... В 2026 году в российских сетях Shadowsocks распознаётся, поэтому Outline часто работает нестабильно.</p>
+<blockquote>
+<p><strong>Коротко</strong></p>
+<ul>
+<li>Проект Jigsaw, открытый код.</li>
+<li>Протокол Shadowsocks.</li>
+<li>Свой сервер через Outline Manager.</li>
+<li>В России — нестабильно.</li>
+</ul>
+</blockquote>
+<h2 id="kak-ustroen">Как устроен</h2>
+<table>
+<thead>
+<tr>
+<th>Часть</th>
+<th>Для кого</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Outline Manager</td>
+<td>Владелец сервера: создаёт ключи</td>
+</tr>
+<tr>
+<td>Outline Client</td>
+<td>Пользователь: вставляет ключ</td>
+</tr>
+<tr>
+<td>Ключ ss://</td>
+<td>Доступ к серверу</td>
+</tr>
+</tbody>
+</table>
+<h2 id="pochemu-nestabilen">Почему нестабилен</h2>
+<p>Shadowsocks без дополнительной маскировки сетевые фильтры научились распознавать. Подробнее — <a href="/shadowsocks-ili-vless/">«Shadowsocks или VLESS»</a>.</p>
+<h2 id="chto-vmesto">Что вместо</h2>
+<ul>
+<li>VLESS Reality через Happ;</li>
+<li>свой сервер с XRay — <a href="/svoj-vpn-na-vps/">«Свой VPN на VPS»</a>;</li>
+<li>Amnezia с протоколами AmneziaWG и XRay — <a href="/amnezia-svoj-server/">«Свой сервер Amnezia»</a>.</li>
+</ul>
+<p>Ключи ss:// можно добавить и в Happ.</p>
+<p>Выбор редакции — Mamba VPN: современный протокол VLESS Reality, 140+ серверов, одна подписка на всю семью (до 10 устройств). После пробного периода — от 249 ₽ в месяц.</p>
+<p><a href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_outline-vpn">Проверить Mamba VPN — 3 дня за 10 ₽</a></p>
+</div>
+    
+    <section class="faq"><h2 id="voprosy">Частые вопросы</h2>
+      <details><summary>Кто сделал Outline?</summary><p>Проект Jigsaw, подразделение Google. Код открыт.</p></details><details><summary>Почему Outline перестал работать?</summary><p>Shadowsocks научились распознавать, поэтому в ряде сетей соединение нестабильно.</p></details>
+    </section>
+    
+    <aside class="promo">
+  <div class="promo__badge">выбор редакции</div>
+  <h2 class="promo__title">Mamba VPN: ключ для Happ за пару минут</h2>
+  <p>Подписка приходит в Telegram-боте @mamba_vpn_bot и добавляется в Happ одной ссылкой. VLESS Reality, 140+ серверов в 20+ странах, до 10 устройств на одну подписку.</p>
+  <ul class="promo__list">
+    <li>Пробный период — 3 дня за 10 ₽</li>
+    <li>Дальше 249 ₽ в месяц, можно отменить</li>
+    <li>Оплата: СБП, «Мир», USDT, Telegram Stars</li>
+  </ul>
+  <a class="btn btn--big" href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_outline-vpn">Попробовать Mamba VPN — 3 дня за 10 ₽</a>
+</aside>
+
+    
+    
+    <section class="rel"><h2 class="rel__h">Читайте также</h2>
+      <div class="cards cards--2"><article class="card">
+  <div class="tags"><a href="/tema/pk/">#пк</a><a href="/tema/nachinayushim/">#для начинающих</a></div>
+  <h3><a href="/svoj-vpn-na-vps/">Свой VPN на VPS: как сделать самому и сколько это стоит</a></h3>
+  <p>Как сделать свой VPN на арендованном VPS: выбор хостинга и страны, установка через готовые панели или Amnezia, протоколы, стоимость в месяц и минусы по сравнению с подпиской.</p>
+  <div class="meta">17 декабря 2026 · 1 мин</div>
+</article>
+<article class="card">
+  <div class="tags"><a href="/tema/nachinayushim/">#для начинающих</a><a href="/tema/pk/">#пк</a></div>
+  <h3><a href="/vpn-dlya-raboty/">VPN для удалённой работы: корпоративный и личный</a></h3>
+  <p>Чем корпоративный VPN отличается от личного, можно ли пользоваться обоими, почему они конфликтуют и как настроить работу из дома и в поездках.</p>
+  <div class="meta">15 декабря 2026 · 1 мин</div>
+</article>
+<article class="card">
+  <div class="tags"><a href="/tema/nachinayushim/">#для начинающих</a><a href="/tema/pk/">#пк</a></div>
+  <h3><a href="/utechka-dns/">Утечка DNS: что это и как её исправить</a></h3>
+  <p>Что такое утечка DNS при VPN, чем она опасна, как проверить и как исправить: DNS в клиенте Happ, режим TUN, настройки браузера и системы.</p>
+  <div class="meta">15 декабря 2026 · 1 мин</div>
+</article>
+<article class="card">
+  <div class="tags"><a href="/tema/pk/">#пк</a><a href="/tema/nachinayushim/">#для начинающих</a></div>
+  <h3><a href="/vpn-i-antivirus/">VPN и антивирус: можно ли вместе</a></h3>
+  <p>Можно ли пользоваться VPN и антивирусом одновременно, почему антивирус иногда блокирует VPN, как настроить исключения и почему одно не заменяет другое.</p>
+  <div class="meta">9 декабря 2026 · 1 мин</div>
+</article>
+</div>
+    </section>
+    
+  </article>
+  <aside class="side">
+    <div class="side__box">
+      <div class="side__k">Пробный период</div>
+      <div class="side__v">3 дня за 10 ₽</div>
+      <p>Mamba VPN: ключ для Happ приходит в Telegram-боте @mamba_vpn_bot.</p>
+      <a class="btn" href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_outline-vpn">3 дня за 10 ₽</a>
+    </div>
+  </aside>
+</div>
+
+</main>
+<footer class="foot">
+  <div class="wrap foot__in">
+    <div>
+      <a class="logo logo--sm" href="/">впн·журнал<span>.</span></a>
+      <p>VPN, Happ и Telegram-боты простыми словами.</p>
+      <p class="muted">Сайт сотрудничает с Mamba VPN, ссылки на Mamba VPN партнёрские. Сайт не является официальным сайтом Happ, Telegram или других упомянутых сервисов. Используйте VPN в соответствии с законодательством вашей страны.</p>
+    </div>
+    <nav class="foot__nav">
+      <a href="/stati/">Все статьи</a>
+      <a href="/tema/">Темы</a>
+      <a href="/o-proekte/">О проекте</a>
+      <a href="/feed.xml">RSS</a>
+    </nav>
+  </div>
+  <div class="wrap foot__copy">© 2026 VPN Журнал</div>
+</footer>
+</body>
+</html>

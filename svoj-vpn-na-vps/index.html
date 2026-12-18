@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Свой VPN на VPS: как сделать самому и сколько это стоит — VPN Журнал</title>
+<meta name="description" content="Как сделать свой VPN на арендованном VPS: выбор хостинга и страны, установка через готовые панели или Amnezia, протоколы, стоимость в месяц и минусы по сравнению с подпиской.">
+<link rel="canonical" href="https://vpn-zhurnal.com/svoj-vpn-na-vps/">
+<meta name="theme-color" content="#f7f7f5">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Свой VPN на VPS: как сделать самому и сколько это стоит">
+<meta property="og:description" content="Как сделать свой VPN на арендованном VPS: выбор хостинга и страны, установка через готовые панели или Amnezia, протоколы, стоимость в месяц и минусы по сравнению с подпиской.">
+<meta property="og:url" content="https://vpn-zhurnal.com/svoj-vpn-na-vps/">
+<meta property="og:locale" content="ru_RU">
+
+<link rel="alternate" type="application/rss+xml" title="VPN Журнал" href="/feed.xml">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top__in">
+    <a class="logo" href="/">впн·журнал<span>.</span></a>
+    <nav class="nav">
+      <a href="/stati/">Статьи</a>
+      <a href="/tema/">Темы</a>
+      <a href="/o-proekte/">О проекте</a>
+      <a class="nav__cta" href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_svoj-vpn-na-vps">3 дня за 10 ₽</a>
+    </nav>
+  </div>
+</header>
+<main>
+
+
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Свой VPN на VPS: как сделать самому и сколько это стоит","description":"Как сделать свой VPN на арендованном VPS: выбор хостинга и страны, установка через готовые панели или Amnezia, протоколы, стоимость в месяц и минусы по сравнению с подпиской.","datePublished":"2026-12-17","dateModified":"2026-12-17","inLanguage":"ru","mainEntityOfPage":"https://vpn-zhurnal.com/svoj-vpn-na-vps/","author":{"@type":"Organization","name":"VPN Журнал","url":"https://vpn-zhurnal.com"},"publisher":{"@type":"Organization","name":"VPN Журнал","url":"https://vpn-zhurnal.com"}}</script>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Сколько стоит свой VPN?","acceptedAnswer":{"@type":"Answer","text":"Аренда простого VPS — обычно от нескольких сотен рублей в месяц. Программы для VPN бесплатные."}},{"@type":"Question","name":"Сложно ли сделать свой VPN?","acceptedAnswer":{"@type":"Answer","text":"С мастерами вроде Amnezia — около получаса без знаний Linux. Ручная установка сложнее."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://vpn-zhurnal.com/"},{"@type":"ListItem","position":2,"name":"VPN на компьютере","item":"https://vpn-zhurnal.com/tema/pk/"},{"@type":"ListItem","position":3,"name":"Свой VPN на VPS: как сделать самому и сколько это стоит"}]}</script>
+<div class="wrap article-grid">
+  <article class="post">
+    <nav class="crumbs"><a href="/">Главная</a> / <a href="/tema/pk/">пк</a></nav>
+    <div class="tags"><a href="/tema/pk/">#пк</a><a href="/tema/nachinayushim/">#для начинающих</a></div>
+    <h1>Свой VPN на VPS: как сделать самому и сколько это стоит</h1>
+    <div class="meta">17 декабря 2026 · 1 мин чтения</div>
+    
+    
+    <div class="prose"><p>Свой VPN на VPS — это арендованный сервер, на который вы ставите программу для VPN и подключаетесь к нему со своих устройств. Простой VPS стоит от нескольких сотен рублей в месяц, а установку можно сделать мастером Amnezia или готовыми панелями для Xray. Плюс — полный контроль, минус — одна страна и все проблемы решаете сами.</p>
+<blockquote>
+<p><strong>Коротко</strong></p>
+<ul>
+<li>Аренда VPS от нескольких сотен ₽ в месяц.</li>
+<li>Установка: Amnezia или панель Xray.</li>
+<li>Один сервер = одна страна.</li>
+<li>Обновления и замены — на вас.</li>
+</ul>
+</blockquote>
+<h2 id="shagi">Шаги</h2>
+<table>
+<thead>
+<tr>
+<th>Шаг</th>
+<th>Что делаете</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Арендуете VPS в нужной стране (Linux)</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Получаете IP, логин и пароль</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Ставите Amnezia или панель для Xray</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Создаёте ключи для своих устройств</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Подключаетесь через клиент</td>
+</tr>
+</tbody>
+</table>
+<p>Пошагово с Amnezia — <a href="/amnezia-svoj-server/">«Свой сервер Amnezia»</a>.</p>
+<h2 id="svoj-server-ili-podpiska">Свой сервер или подписка</h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Свой VPS</th>
+<th>Подписка</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Цена</td>
+<td>От нескольких сотен ₽</td>
+<td>100–300 ₽</td>
+</tr>
+<tr>
+<td>Страны</td>
+<td>Одна</td>
+<td>Много</td>
+</tr>
+<tr>
+<td>Настройка</td>
+<td>Ваша</td>
+<td>Не нужна</td>
+</tr>
+<tr>
+<td>Если заблокировали</td>
+<td>Новый VPS</td>
+<td>Сервис заменит сам</td>
+</tr>
+</tbody>
+</table>
+<p>Подробнее — <a href="/lichnyj-vpn/">«Личный VPN»</a>.</p>
+<p>Выбор редакции — Mamba VPN: современный протокол VLESS Reality, 140+ серверов, одна подписка на всю семью (до 10 устройств). После пробного периода — от 249 ₽ в месяц.</p>
+<p><a href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_svoj-vpn-na-vps">Проверить Mamba VPN — 3 дня за 10 ₽</a></p>
+</div>
+    
+    <section class="faq"><h2 id="voprosy">Частые вопросы</h2>
+      <details><summary>Сколько стоит свой VPN?</summary><p>Аренда простого VPS — обычно от нескольких сотен рублей в месяц. Программы для VPN бесплатные.</p></details><details><summary>Сложно ли сделать свой VPN?</summary><p>С мастерами вроде Amnezia — около получаса без знаний Linux. Ручная установка сложнее.</p></details>
+    </section>
+    
+    <aside class="promo">
+  <div class="promo__badge">выбор редакции</div>
+  <h2 class="promo__title">Mamba VPN: ключ для Happ за пару минут</h2>
+  <p>Подписка приходит в Telegram-боте @mamba_vpn_bot и добавляется в Happ одной ссылкой. VLESS Reality, 140+ серверов в 20+ странах, до 10 устройств на одну подписку.</p>
+  <ul class="promo__list">
+    <li>Пробный период — 3 дня за 10 ₽</li>
+    <li>Дальше 249 ₽ в месяц, можно отменить</li>
+    <li>Оплата: СБП, «Мир», USDT, Telegram Stars</li>
+  </ul>
+  <a class="btn btn--big" href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_svoj-vpn-na-vps">Попробовать Mamba VPN — 3 дня за 10 ₽</a>
+</aside>
+
+    
+    
+    <section class="rel"><h2 class="rel__h">Читайте также</h2>
+      <div class="cards cards--2"><article class="card">
+  <div class="tags"><a href="/tema/nachinayushim/">#для начинающих</a><a href="/tema/pk/">#пк</a></div>
+  <h3><a href="/vpn-dlya-raboty/">VPN для удалённой работы: корпоративный и личный</a></h3>
+  <p>Чем корпоративный VPN отличается от личного, можно ли пользоваться обоими, почему они конфликтуют и как настроить работу из дома и в поездках.</p>
+  <div class="meta">15 декабря 2026 · 1 мин</div>
+</article>
+<article class="card">
+  <div class="tags"><a href="/tema/nachinayushim/">#для начинающих</a><a href="/tema/pk/">#пк</a></div>
+  <h3><a href="/utechka-dns/">Утечка DNS: что это и как её исправить</a></h3>
+  <p>Что такое утечка DNS при VPN, чем она опасна, как проверить и как исправить: DNS в клиенте Happ, режим TUN, настройки браузера и системы.</p>
+  <div class="meta">15 декабря 2026 · 1 мин</div>
+</article>
+<article class="card">
+  <div class="tags"><a href="/tema/pk/">#пк</a><a href="/tema/nachinayushim/">#для начинающих</a></div>
+  <h3><a href="/vpn-i-antivirus/">VPN и антивирус: можно ли вместе</a></h3>
+  <p>Можно ли пользоваться VPN и антивирусом одновременно, почему антивирус иногда блокирует VPN, как настроить исключения и почему одно не заменяет другое.</p>
+  <div class="meta">9 декабря 2026 · 1 мин</div>
+</article>
+<article class="card">
+  <div class="tags"><a href="/tema/nachinayushim/">#для начинающих</a><a href="/tema/pk/">#пк</a></div>
+  <h3><a href="/vstroennyj-vpn/">Встроенный VPN в браузере и телефоне: стоит ли им пользоваться</a></h3>
+  <p>Что такое встроенный VPN в браузерах, антивирусах и смартфонах, чем он отличается от полноценного VPN-сервиса и когда его возможностей достаточно, а когда нет.</p>
+  <div class="meta">5 декабря 2026 · 1 мин</div>
+</article>
+</div>
+    </section>
+    
+  </article>
+  <aside class="side">
+    <div class="side__box">
+      <div class="side__k">Пробный период</div>
+      <div class="side__v">3 дня за 10 ₽</div>
+      <p>Mamba VPN: ключ для Happ приходит в Telegram-боте @mamba_vpn_bot.</p>
+      <a class="btn" href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_svoj-vpn-na-vps">3 дня за 10 ₽</a>
+    </div>
+  </aside>
+</div>
+
+</main>
+<footer class="foot">
+  <div class="wrap foot__in">
+    <div>
+      <a class="logo logo--sm" href="/">впн·журнал<span>.</span></a>
+      <p>VPN, Happ и Telegram-боты простыми словами.</p>
+      <p class="muted">Сайт сотрудничает с Mamba VPN, ссылки на Mamba VPN партнёрские. Сайт не является официальным сайтом Happ, Telegram или других упомянутых сервисов. Используйте VPN в соответствии с законодательством вашей страны.</p>
+    </div>
+    <nav class="foot__nav">
+      <a href="/stati/">Все статьи</a>
+      <a href="/tema/">Темы</a>
+      <a href="/o-proekte/">О проекте</a>
+      <a href="/feed.xml">RSS</a>
+    </nav>
+  </div>
+  <div class="wrap foot__copy">© 2026 VPN Журнал</div>
+</footer>
+</body>
+</html>

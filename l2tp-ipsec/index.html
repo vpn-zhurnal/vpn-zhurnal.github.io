@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>L2TP и IPsec: старые VPN-протоколы, которые ещё встречаются — VPN Журнал</title>
+<meta name="description" content="Что такое L2TP/IPsec и IKEv2: встроенные в Windows, Android и iPhone VPN-протоколы. Где они ещё используются, почему не подходят для повседневного VPN в России и как настроить подключение.">
+<link rel="canonical" href="https://vpn-zhurnal.com/l2tp-ipsec/">
+<meta name="theme-color" content="#f7f7f5">
+<meta property="og:type" content="article">
+<meta property="og:title" content="L2TP и IPsec: старые VPN-протоколы, которые ещё встречаются">
+<meta property="og:description" content="Что такое L2TP/IPsec и IKEv2: встроенные в Windows, Android и iPhone VPN-протоколы. Где они ещё используются, почему не подходят для повседневного VPN в России и как настроить подключение.">
+<meta property="og:url" content="https://vpn-zhurnal.com/l2tp-ipsec/">
+<meta property="og:locale" content="ru_RU">
+
+<link rel="alternate" type="application/rss+xml" title="VPN Журнал" href="/feed.xml">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top__in">
+    <a class="logo" href="/">впн·журнал<span>.</span></a>
+    <nav class="nav">
+      <a href="/stati/">Статьи</a>
+      <a href="/tema/">Темы</a>
+      <a href="/o-proekte/">О проекте</a>
+      <a class="nav__cta" href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_l2tp-ipsec">3 дня за 10 ₽</a>
+    </nav>
+  </div>
+</header>
+<main>
+
+
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"L2TP и IPsec: старые VPN-протоколы, которые ещё встречаются","description":"Что такое L2TP/IPsec и IKEv2: встроенные в Windows, Android и iPhone VPN-протоколы. Где они ещё используются, почему не подходят для повседневного VPN в России и как настроить подключение.","datePublished":"2026-11-26","dateModified":"2026-11-26","inLanguage":"ru","mainEntityOfPage":"https://vpn-zhurnal.com/l2tp-ipsec/","author":{"@type":"Organization","name":"VPN Журнал","url":"https://vpn-zhurnal.com"},"publisher":{"@type":"Organization","name":"VPN Журнал","url":"https://vpn-zhurnal.com"}}</script>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Что такое L2TP/IPsec?","acceptedAnswer":{"@type":"Answer","text":"Связка двух протоколов: L2TP создаёт туннель, IPsec его шифрует. Встроена почти во все системы."}},{"@type":"Question","name":"Почему L2TP не подходит для обычного VPN?","acceptedAnswer":{"@type":"Answer","text":"Он использует известные порты и легко распознаётся, к тому же работает медленнее современных протоколов."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://vpn-zhurnal.com/"},{"@type":"ListItem","position":2,"name":"VPN для начинающих","item":"https://vpn-zhurnal.com/tema/nachinayushim/"},{"@type":"ListItem","position":3,"name":"L2TP и IPsec: старые VPN-протоколы, которые ещё встречаются"}]}</script>
+<div class="wrap article-grid">
+  <article class="post">
+    <nav class="crumbs"><a href="/">Главная</a> / <a href="/tema/nachinayushim/">для начинающих</a></nav>
+    <div class="tags"><a href="/tema/nachinayushim/">#для начинающих</a><a href="/tema/pk/">#пк</a></div>
+    <h1>L2TP и IPsec: старые VPN-протоколы, которые ещё встречаются</h1>
+    <div class="meta">26 ноября 2026 · 1 мин чтения</div>
+    
+    
+    <details class="toc" open><summary>Содержание</summary><ol><li><a href="#l2tp-ikev2-i-sovremennye-protokoly">L2TP, IKEv2 и современные протоколы</a></li><li><a href="#kak-nastroit">Как настроить</a></li><li><a href="#gde-on-nuzhen">Где он нужен</a></li></ol></details>
+    
+    <div class="prose"><p>L2TP/IPsec — старая связка протоколов: L2TP создаёт туннель, IPsec его шифрует. Она встроена почти во все системы — Windows, macOS, Android и iPhone, — поэтому её до сих пор используют в корпоративных сетях и роутерах. Для повседневного VPN в России L2TP подходит плохо: он работает на известных портах, легко распознаётся и медленнее современных протоколов.</p>
+<blockquote>
+<p><strong>Коротко</strong></p>
+<ul>
+<li>Встроен во все системы.</li>
+<li>Используется в офисах и роутерах.</li>
+<li>Легко распознаётся.</li>
+<li>IKEv2 — более новый родственник.</li>
+</ul>
+</blockquote>
+<h2 id="l2tp-ikev2-i-sovremennye-protokoly">L2TP, IKEv2 и современные протоколы</h2>
+<table>
+<thead>
+<tr>
+<th>Протокол</th>
+<th>Где встречается</th>
+<th>Стабильность в РФ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>L2TP/IPsec</td>
+<td>Офисы, роутеры, системы</td>
+<td>Низкая</td>
+</tr>
+<tr>
+<td>IKEv2</td>
+<td>iPhone, Windows, корпоративные сети</td>
+<td>Средняя</td>
+</tr>
+<tr>
+<td>VLESS Reality</td>
+<td>Клиенты Xray, Happ</td>
+<td>Высокая</td>
+</tr>
+</tbody>
+</table>
+<h2 id="kak-nastroit">Как настроить</h2>
+<p>Нужны адрес сервера, логин, пароль и общий ключ (PSK). Где ввести — <a href="/vpn-bez-prilozheniya/">«VPN без приложения»</a>. Частые ошибки Windows 809 и 789 — <a href="/oshibki-vpn/">«Ошибки VPN»</a>.</p>
+<h2 id="gde-on-nuzhen">Где он нужен</h2>
+<p>Подключение к рабочей сети — <a href="/vpn-udalennyj-dostup/">«VPN для удалённого доступа»</a>.</p>
+<p>Если нужен VPN, который просто работает, попробуйте Mamba VPN: ключ приходит в боте @mamba_vpn_bot, подключение — в Happ за пару минут, оплата через СБП, «Мир», USDT или Telegram Stars.</p>
+<p><a href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_l2tp-ipsec">Mamba VPN: пробный период 3 дня за 10 ₽</a></p>
+</div>
+    
+    <section class="faq"><h2 id="voprosy">Частые вопросы</h2>
+      <details><summary>Что такое L2TP/IPsec?</summary><p>Связка двух протоколов: L2TP создаёт туннель, IPsec его шифрует. Встроена почти во все системы.</p></details><details><summary>Почему L2TP не подходит для обычного VPN?</summary><p>Он использует известные порты и легко распознаётся, к тому же работает медленнее современных протоколов.</p></details>
+    </section>
+    
+    <aside class="promo">
+  <div class="promo__badge">выбор редакции</div>
+  <h2 class="promo__title">Mamba VPN: ключ для Happ за пару минут</h2>
+  <p>Подписка приходит в Telegram-боте @mamba_vpn_bot и добавляется в Happ одной ссылкой. VLESS Reality, 140+ серверов в 20+ странах, до 10 устройств на одну подписку.</p>
+  <ul class="promo__list">
+    <li>Пробный период — 3 дня за 10 ₽</li>
+    <li>Дальше 249 ₽ в месяц, можно отменить</li>
+    <li>Оплата: СБП, «Мир», USDT, Telegram Stars</li>
+  </ul>
+  <a class="btn btn--big" href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_l2tp-ipsec">Попробовать Mamba VPN — 3 дня за 10 ₽</a>
+</aside>
+
+    
+    
+    <section class="rel"><h2 class="rel__h">Читайте также</h2>
+      <div class="cards cards--2"><article class="card">
+  <div class="tags"><a href="/tema/pk/">#пк</a><a href="/tema/nachinayushim/">#для начинающих</a></div>
+  <h3><a href="/svoj-vpn-na-vps/">Свой VPN на VPS: как сделать самому и сколько это стоит</a></h3>
+  <p>Как сделать свой VPN на арендованном VPS: выбор хостинга и страны, установка через готовые панели или Amnezia, протоколы, стоимость в месяц и минусы по сравнению с подпиской.</p>
+  <div class="meta">17 декабря 2026 · 1 мин</div>
+</article>
+<article class="card">
+  <div class="tags"><a href="/tema/nachinayushim/">#для начинающих</a><a href="/tema/pk/">#пк</a></div>
+  <h3><a href="/vpn-dlya-raboty/">VPN для удалённой работы: корпоративный и личный</a></h3>
+  <p>Чем корпоративный VPN отличается от личного, можно ли пользоваться обоими, почему они конфликтуют и как настроить работу из дома и в поездках.</p>
+  <div class="meta">15 декабря 2026 · 1 мин</div>
+</article>
+<article class="card">
+  <div class="tags"><a href="/tema/nachinayushim/">#для начинающих</a><a href="/tema/pk/">#пк</a></div>
+  <h3><a href="/utechka-dns/">Утечка DNS: что это и как её исправить</a></h3>
+  <p>Что такое утечка DNS при VPN, чем она опасна, как проверить и как исправить: DNS в клиенте Happ, режим TUN, настройки браузера и системы.</p>
+  <div class="meta">15 декабря 2026 · 1 мин</div>
+</article>
+<article class="card">
+  <div class="tags"><a href="/tema/pk/">#пк</a><a href="/tema/nachinayushim/">#для начинающих</a></div>
+  <h3><a href="/vpn-i-antivirus/">VPN и антивирус: можно ли вместе</a></h3>
+  <p>Можно ли пользоваться VPN и антивирусом одновременно, почему антивирус иногда блокирует VPN, как настроить исключения и почему одно не заменяет другое.</p>
+  <div class="meta">9 декабря 2026 · 1 мин</div>
+</article>
+</div>
+    </section>
+    
+  </article>
+  <aside class="side">
+    <div class="side__box">
+      <div class="side__k">Пробный период</div>
+      <div class="side__v">3 дня за 10 ₽</div>
+      <p>Mamba VPN: ключ для Happ приходит в Telegram-боте @mamba_vpn_bot.</p>
+      <a class="btn" href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_l2tp-ipsec">3 дня за 10 ₽</a>
+    </div>
+  </aside>
+</div>
+
+</main>
+<footer class="foot">
+  <div class="wrap foot__in">
+    <div>
+      <a class="logo logo--sm" href="/">впн·журнал<span>.</span></a>
+      <p>VPN, Happ и Telegram-боты простыми словами.</p>
+      <p class="muted">Сайт сотрудничает с Mamba VPN, ссылки на Mamba VPN партнёрские. Сайт не является официальным сайтом Happ, Telegram или других упомянутых сервисов. Используйте VPN в соответствии с законодательством вашей страны.</p>
+    </div>
+    <nav class="foot__nav">
+      <a href="/stati/">Все статьи</a>
+      <a href="/tema/">Темы</a>
+      <a href="/o-proekte/">О проекте</a>
+      <a href="/feed.xml">RSS</a>
+    </nav>
+  </div>
+  <div class="wrap foot__copy">© 2026 VPN Журнал</div>
+</footer>
+</body>
+</html>
