@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Корпоративный VPN: Cisco, Check Point, FortiClient и другие — VPN Журнал</title>
+<meta name="description" content="Что такое рабочий VPN, чем Cisco Secure Client, Check Point, FortiClient и Kerio отличаются от обычного VPN, как подключиться из дома и что видит работодатель.">
+<link rel="canonical" href="https://vpn-zhurnal.com/korporativnyj-vpn/">
+<meta name="theme-color" content="#f7f7f5">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Корпоративный VPN: Cisco, Check Point, FortiClient и другие">
+<meta property="og:description" content="Что такое рабочий VPN, чем Cisco Secure Client, Check Point, FortiClient и Kerio отличаются от обычного VPN, как подключиться из дома и что видит работодатель.">
+<meta property="og:url" content="https://vpn-zhurnal.com/korporativnyj-vpn/">
+<meta property="og:locale" content="ru_RU">
+
+<link rel="alternate" type="application/rss+xml" title="VPN Журнал" href="/feed.xml">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top__in">
+    <a class="logo" href="/">впн·журнал<span>.</span></a>
+    <nav class="nav">
+      <a href="/stati/">Статьи</a>
+      <a href="/tema/">Темы</a>
+      <a href="/o-proekte/">О проекте</a>
+      <a class="nav__cta" href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_korporativnyj-vpn">3 дня за 10 ₽</a>
+    </nav>
+  </div>
+</header>
+<main>
+
+
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Корпоративный VPN: Cisco, Check Point, FortiClient и другие","description":"Что такое рабочий VPN, чем Cisco Secure Client, Check Point, FortiClient и Kerio отличаются от обычного VPN, как подключиться из дома и что видит работодатель.","datePublished":"2026-12-19","dateModified":"2026-12-19","inLanguage":"ru","mainEntityOfPage":"https://vpn-zhurnal.com/korporativnyj-vpn/","author":{"@type":"Organization","name":"VPN Журнал","url":"https://vpn-zhurnal.com"},"publisher":{"@type":"Organization","name":"VPN Журнал","url":"https://vpn-zhurnal.com"}}</script>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Можно ли пользоваться рабочим VPN для личных дел?","acceptedAnswer":{"@type":"Answer","text":"Лучше не стоит. Трафик проходит через сеть компании, и администратор может видеть, куда вы подключаетесь."}},{"@type":"Question","name":"Где взять адрес сервера и пароль?","acceptedAnswer":{"@type":"Answer","text":"Только у ИТ-отдела вашей компании. Сама программа без этих данных не работает."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://vpn-zhurnal.com/"},{"@type":"ListItem","position":2,"name":"VPN на компьютере","item":"https://vpn-zhurnal.com/tema/pk/"},{"@type":"ListItem","position":3,"name":"Корпоративный VPN: Cisco, Check Point, FortiClient и другие"}]}</script>
+<div class="wrap article-grid">
+  <article class="post">
+    <nav class="crumbs"><a href="/">Главная</a> / <a href="/tema/pk/">пк</a></nav>
+    <div class="tags"><a href="/tema/pk/">#пк</a><a href="/tema/nachinayushim/">#для начинающих</a></div>
+    <h1>Корпоративный VPN: Cisco, Check Point, FortiClient и другие</h1>
+    <div class="meta">19 декабря 2026 · 1 мин чтения</div>
+    
+    
+    <details class="toc" open><summary>Содержание</summary><ol><li><a href="#kakie-programmy-vstrechayutsya">Какие программы встречаются</a></li><li><a href="#rabochij-i-lichnyj-vpn">Рабочий и личный VPN</a></li><li><a href="#esli-ne-podklyuchaetsya">Если не подключается</a></li></ol></details>
+    
+    <div class="prose"><p>Корпоративный VPN соединяет ваш компьютер с внутренней сетью компании: почтой, файлами, 1С. Cisco Secure Client, Check Point, FortiClient и Kerio — это программы для такого доступа. Адрес, логин и код подтверждения выдаёт ИТ-отдел. Для личного интернета такие программы не предназначены.</p>
+<blockquote>
+<p><strong>Коротко</strong></p>
+<ul>
+<li>Программа без данных от работодателя бесполезна.</li>
+<li>Cisco AnyConnect теперь называется Cisco Secure Client.</li>
+<li>Компания может видеть трафик, который идёт через её сеть.</li>
+<li>Личные дела держите вне рабочего подключения.</li>
+</ul>
+</blockquote>
+<h2 id="kakie-programmy-vstrechayutsya">Какие программы встречаются</h2>
+<table>
+<thead>
+<tr>
+<th>Программа</th>
+<th>Что спросить у ИТ-отдела</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cisco Secure Client (AnyConnect)</td>
+<td>Адрес шлюза, логин, второй фактор</td>
+</tr>
+<tr>
+<td>Check Point Endpoint Security</td>
+<td>Адрес сайта, способ входа</td>
+</tr>
+<tr>
+<td>FortiClient</td>
+<td>Тип VPN, адрес шлюза, порт</td>
+</tr>
+<tr>
+<td>Kerio Control VPN Client</td>
+<td>Имя сервера, логин</td>
+</tr>
+<tr>
+<td><a href="/openvpn/">OpenVPN</a></td>
+<td>Файл .ovpn</td>
+</tr>
+</tbody>
+</table>
+<h2 id="rabochij-i-lichnyj-vpn">Рабочий и личный VPN</h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Рабочий</th>
+<th>Личный</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Зачем</td>
+<td>Доступ к сети компании</td>
+<td>Защита своего трафика</td>
+</tr>
+<tr>
+<td>Кто управляет</td>
+<td>ИТ-отдел</td>
+<td>Вы и VPN-сервис</td>
+</tr>
+<tr>
+<td>Кто видит подключения</td>
+<td>Администратор</td>
+<td>Зависит от сервиса</td>
+</tr>
+</tbody>
+</table>
+<h2 id="esli-ne-podklyuchaetsya">Если не подключается</h2>
+<ol>
+<li>Проверьте интернет без VPN.</li>
+<li>Выключите личный VPN: два туннеля часто конфликтуют.</li>
+<li>Сверьте время на компьютере, от него зависят одноразовые коды.</li>
+<li>Проверьте, не истёк ли пароль.</li>
+<li>Сообщите в ИТ-отдел точный текст ошибки и время.</li>
+</ol>
+<p>Скачивайте программу по ссылке от работодателя. Поддельные установщики корпоративных VPN — известный способ украсть пароли.</p>
+<p>О подключении к офису подробнее — <a href="/vpn-udalennyj-dostup/">«Удалённый доступ через VPN»</a>, о личных задачах — <a href="/vpn-dlya-raboty/">«VPN для работы»</a>.</p>
+<p>Mamba VPN — личный сервис: он пригодится в кафе или отеле, но доступа к сети компании не даёт. <a href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_korporativnyj-vpn">3 дня за 10 ₽</a>.</p>
+</div>
+    
+    <section class="faq"><h2 id="voprosy">Частые вопросы</h2>
+      <details><summary>Можно ли пользоваться рабочим VPN для личных дел?</summary><p>Лучше не стоит. Трафик проходит через сеть компании, и администратор может видеть, куда вы подключаетесь.</p></details><details><summary>Где взять адрес сервера и пароль?</summary><p>Только у ИТ-отдела вашей компании. Сама программа без этих данных не работает.</p></details>
+    </section>
+    
+    <aside class="promo">
+  <div class="promo__badge">выбор редакции</div>
+  <h2 class="promo__title">Mamba VPN: ключ для Happ за пару минут</h2>
+  <p>Подписка приходит в Telegram-боте @mamba_vpn_bot и добавляется в Happ одной ссылкой. VLESS Reality, 140+ серверов в 20+ странах, до 10 устройств на одну подписку.</p>
+  <ul class="promo__list">
+    <li>Пробный период — 3 дня за 10 ₽</li>
+    <li>Дальше 249 ₽ в месяц, можно отменить</li>
+    <li>Оплата: СБП, «Мир», USDT, Telegram Stars</li>
+  </ul>
+  <a class="btn btn--big" href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_korporativnyj-vpn">Попробовать Mamba VPN — 3 дня за 10 ₽</a>
+</aside>
+
+    
+    
+    <section class="rel"><h2 class="rel__h">Читайте также</h2>
+      <div class="cards cards--2"><article class="card">
+  <div class="tags"><a href="/tema/nachinayushim/">#для начинающих</a><a href="/tema/pk/">#пк</a></div>
+  <h3><a href="/openvpn/">OpenVPN: что это, как подключиться и где взять файл .ovpn</a></h3>
+  <p>Что такое OpenVPN простыми словами, чем протокол отличается от приложения OpenVPN Connect, как добавить файл .ovpn на телефон и компьютер и что делать при ошибках.</p>
+  <div class="meta">22 декабря 2026 · 1 мин</div>
+</article>
+<article class="card">
+  <div class="tags"><a href="/tema/nachinayushim/">#для начинающих</a><a href="/tema/pk/">#пк</a></div>
+  <h3><a href="/pptp/">PPTP: почему этот VPN-протокол больше не стоит использовать</a></h3>
+  <p>Что такое PPTP, почему он считается небезопасным, на каких устройствах его убрали и чем заменить, если роутер, офис или провайдер до сих пор его предлагает.</p>
+  <div class="meta">21 декабря 2026 · 1 мин</div>
+</article>
+<article class="card">
+  <div class="tags"><a href="/tema/nachinayushim/">#для начинающих</a><a href="/tema/pk/">#пк</a></div>
+  <h3><a href="/porty-vpn/">Порты VPN: какие используют OpenVPN, WireGuard, L2TP и VLESS</a></h3>
+  <p>Таблица портов популярных VPN-протоколов: OpenVPN, WireGuard, IKEv2, L2TP, PPTP, SSTP, VLESS. Когда нужно открывать порт на роутере, а когда ничего делать не надо.</p>
+  <div class="meta">18 декабря 2026 · 2 мин</div>
+</article>
+<article class="card">
+  <div class="tags"><a href="/tema/pk/">#пк</a><a href="/tema/nachinayushim/">#для начинающих</a></div>
+  <h3><a href="/svoj-vpn-na-vps/">Свой VPN на VPS: как сделать самому и сколько это стоит</a></h3>
+  <p>Как сделать свой VPN на арендованном VPS: выбор хостинга и страны, установка через готовые панели или Amnezia, протоколы, стоимость в месяц и минусы по сравнению с подпиской.</p>
+  <div class="meta">17 декабря 2026 · 1 мин</div>
+</article>
+</div>
+    </section>
+    
+  </article>
+  <aside class="side">
+    <div class="side__box">
+      <div class="side__k">Пробный период</div>
+      <div class="side__v">3 дня за 10 ₽</div>
+      <p>Mamba VPN: ключ для Happ приходит в Telegram-боте @mamba_vpn_bot.</p>
+      <a class="btn" href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_korporativnyj-vpn">3 дня за 10 ₽</a>
+    </div>
+  </aside>
+</div>
+
+</main>
+<footer class="foot">
+  <div class="wrap foot__in">
+    <div>
+      <a class="logo logo--sm" href="/">впн·журнал<span>.</span></a>
+      <p>VPN, Happ и Telegram-боты простыми словами.</p>
+      <p class="muted">Сайт сотрудничает с Mamba VPN, ссылки на Mamba VPN партнёрские. Сайт не является официальным сайтом Happ, Telegram или других упомянутых сервисов. Используйте VPN в соответствии с законодательством вашей страны.</p>
+    </div>
+    <nav class="foot__nav">
+      <a href="/stati/">Все статьи</a>
+      <a href="/tema/">Темы</a>
+      <a href="/o-proekte/">О проекте</a>
+      <a href="/feed.xml">RSS</a>
+    </nav>
+  </div>
+  <div class="wrap foot__copy">© 2026 VPN Журнал</div>
+</footer>
+</body>
+</html>

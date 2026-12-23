@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hiddify: как установить клиент, добавить подписку и включить — VPN Журнал</title>
+<meta name="description" content="Пошаговая инструкция по Hiddify для Android, iPhone, Windows, macOS и Linux: где скачать, как добавить профиль из буфера, включить TUN и что делать при ошибках.">
+<link rel="canonical" href="https://vpn-zhurnal.com/hiddify-vpn/">
+<meta name="theme-color" content="#f7f7f5">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Hiddify: как установить клиент, добавить подписку и включить">
+<meta property="og:description" content="Пошаговая инструкция по Hiddify для Android, iPhone, Windows, macOS и Linux: где скачать, как добавить профиль из буфера, включить TUN и что делать при ошибках.">
+<meta property="og:url" content="https://vpn-zhurnal.com/hiddify-vpn/">
+<meta property="og:locale" content="ru_RU">
+
+<link rel="alternate" type="application/rss+xml" title="VPN Журнал" href="/feed.xml">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top__in">
+    <a class="logo" href="/">впн·журнал<span>.</span></a>
+    <nav class="nav">
+      <a href="/stati/">Статьи</a>
+      <a href="/tema/">Темы</a>
+      <a href="/o-proekte/">О проекте</a>
+      <a class="nav__cta" href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_hiddify-vpn">3 дня за 10 ₽</a>
+    </nav>
+  </div>
+</header>
+<main>
+
+
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Hiddify: как установить клиент, добавить подписку и включить","description":"Пошаговая инструкция по Hiddify для Android, iPhone, Windows, macOS и Linux: где скачать, как добавить профиль из буфера, включить TUN и что делать при ошибках.","datePublished":"2026-12-21","dateModified":"2026-12-21","inLanguage":"ru","mainEntityOfPage":"https://vpn-zhurnal.com/hiddify-vpn/","author":{"@type":"Organization","name":"VPN Журнал","url":"https://vpn-zhurnal.com"},"publisher":{"@type":"Organization","name":"VPN Журнал","url":"https://vpn-zhurnal.com"}}</script>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Hiddify даёт бесплатные серверы?","acceptedAnswer":{"@type":"Answer","text":"Нет, Hiddify — это клиент. Ключ или ссылку-подписку нужно получить у VPN-сервиса или создать на своём сервере."}},{"@type":"Question","name":"Нужен ли режим TUN?","acceptedAnswer":{"@type":"Answer","text":"На компьютере он направляет через VPN все программы, а не только браузер. Для него приложение запускают с правами администратора."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://vpn-zhurnal.com/"},{"@type":"ListItem","position":2,"name":"VPN для Android","item":"https://vpn-zhurnal.com/tema/android/"},{"@type":"ListItem","position":3,"name":"Hiddify: как установить клиент, добавить подписку и включить"}]}</script>
+<div class="wrap article-grid">
+  <article class="post">
+    <nav class="crumbs"><a href="/">Главная</a> / <a href="/tema/android/">android</a></nav>
+    <div class="tags"><a href="/tema/android/">#android</a><a href="/tema/pk/">#пк</a></div>
+    <h1>Hiddify: как установить клиент, добавить подписку и включить</h1>
+    <div class="meta">21 декабря 2026 · 1 мин чтения</div>
+    
+    
+    <details class="toc" open><summary>Содержание</summary><ol><li><a href="#gde-skachat">Где скачать</a></li><li><a href="#kak-dobavit-podpisku">Как добавить подписку</a></li><li><a href="#kak-vklyuchit-tun-na-kompyutere">Как включить TUN на компьютере</a></li><li><a href="#esli-ne-podklyuchaetsya">Если не подключается</a></li></ol></details>
+    
+    <div class="prose"><p>Hiddify — бесплатный клиент с открытым кодом для Android, iPhone, Windows, macOS и Linux. Своих серверов у него нет: вы добавляете ссылку-подписку или ключ от сервиса и нажимаете кнопку подключения. Поддерживаются VLESS, Reality, VMess, Trojan, Hysteria, TUIC и WireGuard.</p>
+<blockquote>
+<p><strong>Коротко</strong></p>
+<ul>
+<li>Клиент бесплатный, доступ к серверам отдельно.</li>
+<li>Профиль добавляется кнопкой «+» из буфера обмена.</li>
+<li>Сервер с меньшей задержкой выбирается автоматически.</li>
+<li>На ПК для всех программ нужен режим TUN.</li>
+</ul>
+</blockquote>
+<h2 id="gde-skachat">Где скачать</h2>
+<p>Берите приложение в Google Play, App Store, Microsoft Store или на странице hiddify/hiddify-app на GitHub. Наличие в магазине зависит от страны аккаунта. Сайты-копии с похожим названием лучше обходить стороной.</p>
+<h2 id="kak-dobavit-podpisku">Как добавить подписку</h2>
+<ol>
+<li>Скопируйте ссылку-подписку или ключ.</li>
+<li>Откройте Hiddify и нажмите «+» на главном экране.</li>
+<li>Выберите добавление из буфера обмена.</li>
+<li>Если не сработало, выберите ручной ввод: укажите имя и вставьте ссылку в поле URL.</li>
+<li>Нажмите большую кнопку в центре и разрешите добавить VPN.</li>
+</ol>
+<h2 id="kak-vklyuchit-tun-na-kompyutere">Как включить TUN на компьютере</h2>
+<p>Закройте программу через значок в трее, запустите её от имени администратора и включите TUN в настройках. Без этого через VPN могут идти только программы, которые учитывают системный прокси.</p>
+<h2 id="esli-ne-podklyuchaetsya">Если не подключается</h2>
+<table>
+<thead>
+<tr>
+<th>Симптом</th>
+<th>Что сделать</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Профиль не добавляется</td>
+<td>Скопируйте ссылку целиком, без пробелов</td>
+</tr>
+<tr>
+<td>Все серверы с ошибкой</td>
+<td>Обновите профиль, проверьте срок подписки</td>
+</tr>
+<tr>
+<td>Работает только браузер</td>
+<td>Включите TUN</td>
+</tr>
+<tr>
+<td>Подключено, сайтов нет</td>
+<td><a href="/vpn-net-interneta/">Разбор причин</a></td>
+</tr>
+</tbody>
+</table>
+<p>Сравнение с другим клиентом — <a href="/happ-ili-hiddify/">«Happ или Hiddify»</a>.</p>
+<p>Для Mamba VPN рекомендован клиент Happ: инструкции и поддержка сервиса рассчитаны на него. <a href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_hiddify-vpn">Попробовать 3 дня за 10 ₽</a>.</p>
+</div>
+    
+    <section class="faq"><h2 id="voprosy">Частые вопросы</h2>
+      <details><summary>Hiddify даёт бесплатные серверы?</summary><p>Нет, Hiddify — это клиент. Ключ или ссылку-подписку нужно получить у VPN-сервиса или создать на своём сервере.</p></details><details><summary>Нужен ли режим TUN?</summary><p>На компьютере он направляет через VPN все программы, а не только браузер. Для него приложение запускают с правами администратора.</p></details>
+    </section>
+    
+    <aside class="promo">
+  <div class="promo__badge">выбор редакции</div>
+  <h2 class="promo__title">Mamba VPN: ключ для Happ за пару минут</h2>
+  <p>Подписка приходит в Telegram-боте @mamba_vpn_bot и добавляется в Happ одной ссылкой. VLESS Reality, 140+ серверов в 20+ странах, до 10 устройств на одну подписку.</p>
+  <ul class="promo__list">
+    <li>Пробный период — 3 дня за 10 ₽</li>
+    <li>Дальше 249 ₽ в месяц, можно отменить</li>
+    <li>Оплата: СБП, «Мир», USDT, Telegram Stars</li>
+  </ul>
+  <a class="btn btn--big" href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_hiddify-vpn">Попробовать Mamba VPN — 3 дня за 10 ₽</a>
+</aside>
+
+    
+    
+    <section class="rel"><h2 class="rel__h">Читайте также</h2>
+      <div class="cards cards--2"><article class="card">
+  <div class="tags"><a href="/tema/pk/">#пк</a><a href="/tema/android/">#android</a></div>
+  <h3><a href="/amnezia-vpn-ustanovka/">Как установить Amnezia VPN на телефон и ПК: пошагово</a></h3>
+  <p>Как скачать и установить Amnezia VPN на Android, iPhone, Windows и macOS, где брать официальный клиент, как подключить свой сервер или Premium и что делать при ошибках.</p>
+  <div class="meta">6 декабря 2026 · 1 мин</div>
+</article>
+<article class="card">
+  <div class="tags"><a href="/tema/pk/">#пк</a><a href="/tema/android/">#android</a></div>
+  <h3><a href="/vpn-i-google/">Google с VPN: язык, регион и проверки «я не робот»</a></h3>
+  <p>Почему Google с включённым VPN меняет язык и регион, показывает другие результаты и просит пройти проверку «я не робот». Как вернуть русский язык и уменьшить количество проверок.</p>
+  <div class="meta">26 ноября 2026 · 1 мин</div>
+</article>
+<article class="card">
+  <div class="tags"><a href="/tema/nachinayushim/">#для начинающих</a><a href="/tema/pk/">#пк</a></div>
+  <h3><a href="/openvpn/">OpenVPN: что это, как подключиться и где взять файл .ovpn</a></h3>
+  <p>Что такое OpenVPN простыми словами, чем протокол отличается от приложения OpenVPN Connect, как добавить файл .ovpn на телефон и компьютер и что делать при ошибках.</p>
+  <div class="meta">22 декабря 2026 · 1 мин</div>
+</article>
+<article class="card">
+  <div class="tags"><a href="/tema/android/">#android</a><a href="/tema/besplatno/">#бесплатно</a></div>
+  <h3><a href="/vpn-4pda/">VPN с 4PDA: безопасно ли скачивать APK с форума</a></h3>
+  <p>Что искать в темах 4PDA про VPN, чем оригинальный APK отличается от мода, как проверить файл перед установкой и когда лучше взять приложение в официальном источнике.</p>
+  <div class="meta">22 декабря 2026 · 1 мин</div>
+</article>
+</div>
+    </section>
+    
+  </article>
+  <aside class="side">
+    <div class="side__box">
+      <div class="side__k">Пробный период</div>
+      <div class="side__v">3 дня за 10 ₽</div>
+      <p>Mamba VPN: ключ для Happ приходит в Telegram-боте @mamba_vpn_bot.</p>
+      <a class="btn" href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_hiddify-vpn">3 дня за 10 ₽</a>
+    </div>
+  </aside>
+</div>
+
+</main>
+<footer class="foot">
+  <div class="wrap foot__in">
+    <div>
+      <a class="logo logo--sm" href="/">впн·журнал<span>.</span></a>
+      <p>VPN, Happ и Telegram-боты простыми словами.</p>
+      <p class="muted">Сайт сотрудничает с Mamba VPN, ссылки на Mamba VPN партнёрские. Сайт не является официальным сайтом Happ, Telegram или других упомянутых сервисов. Используйте VPN в соответствии с законодательством вашей страны.</p>
+    </div>
+    <nav class="foot__nav">
+      <a href="/stati/">Все статьи</a>
+      <a href="/tema/">Темы</a>
+      <a href="/o-proekte/">О проекте</a>
+      <a href="/feed.xml">RSS</a>
+    </nav>
+  </div>
+  <div class="wrap foot__copy">© 2026 VPN Журнал</div>
+</footer>
+</body>
+</html>

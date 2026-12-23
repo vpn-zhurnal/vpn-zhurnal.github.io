@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PPTP: почему этот VPN-протокол больше не стоит использовать — VPN Журнал</title>
+<meta name="description" content="Что такое PPTP, почему он считается небезопасным, на каких устройствах его убрали и чем заменить, если роутер, офис или провайдер до сих пор его предлагает.">
+<link rel="canonical" href="https://vpn-zhurnal.com/pptp/">
+<meta name="theme-color" content="#f7f7f5">
+<meta property="og:type" content="article">
+<meta property="og:title" content="PPTP: почему этот VPN-протокол больше не стоит использовать">
+<meta property="og:description" content="Что такое PPTP, почему он считается небезопасным, на каких устройствах его убрали и чем заменить, если роутер, офис или провайдер до сих пор его предлагает.">
+<meta property="og:url" content="https://vpn-zhurnal.com/pptp/">
+<meta property="og:locale" content="ru_RU">
+
+<link rel="alternate" type="application/rss+xml" title="VPN Журнал" href="/feed.xml">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top__in">
+    <a class="logo" href="/">впн·журнал<span>.</span></a>
+    <nav class="nav">
+      <a href="/stati/">Статьи</a>
+      <a href="/tema/">Темы</a>
+      <a href="/o-proekte/">О проекте</a>
+      <a class="nav__cta" href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_pptp">3 дня за 10 ₽</a>
+    </nav>
+  </div>
+</header>
+<main>
+
+
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"PPTP: почему этот VPN-протокол больше не стоит использовать","description":"Что такое PPTP, почему он считается небезопасным, на каких устройствах его убрали и чем заменить, если роутер, офис или провайдер до сих пор его предлагает.","datePublished":"2026-12-21","dateModified":"2026-12-21","inLanguage":"ru","mainEntityOfPage":"https://vpn-zhurnal.com/pptp/","author":{"@type":"Organization","name":"VPN Журнал","url":"https://vpn-zhurnal.com"},"publisher":{"@type":"Organization","name":"VPN Журнал","url":"https://vpn-zhurnal.com"}}</script>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Почему на Android нет PPTP?","acceptedAnswer":{"@type":"Answer","text":"Начиная с Android 12 система не поддерживает новые подключения PPTP и L2TP. Нужен другой протокол или отдельное приложение."}},{"@type":"Question","name":"PPTP и VPN от провайдера — одно и то же?","acceptedAnswer":{"@type":"Answer","text":"Некоторые провайдеры используют PPTP для входа в интернет. Это способ авторизации, а не защита ваших данных."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://vpn-zhurnal.com/"},{"@type":"ListItem","position":2,"name":"VPN для начинающих","item":"https://vpn-zhurnal.com/tema/nachinayushim/"},{"@type":"ListItem","position":3,"name":"PPTP: почему этот VPN-протокол больше не стоит использовать"}]}</script>
+<div class="wrap article-grid">
+  <article class="post">
+    <nav class="crumbs"><a href="/">Главная</a> / <a href="/tema/nachinayushim/">для начинающих</a></nav>
+    <div class="tags"><a href="/tema/nachinayushim/">#для начинающих</a><a href="/tema/pk/">#пк</a></div>
+    <h1>PPTP: почему этот VPN-протокол больше не стоит использовать</h1>
+    <div class="meta">21 декабря 2026 · 1 мин чтения</div>
+    
+    
+    <details class="toc" open><summary>Содержание</summary><ol><li><a href="#chto-ne-tak-s-bezopasnostyu">Что не так с безопасностью</a></li><li><a href="#gde-on-esche-vstrechaetsya">Где он ещё встречается</a></li><li><a href="#chem-zamenit">Чем заменить</a></li><li><a href="#esli-bez-pptp-nikak">Если без PPTP никак</a></li></ol></details>
+    
+    <div class="prose"><p>PPTP — один из самых старых VPN-протоколов, он появился в 1990-х. Его легко настроить, но защита взломана: для новых подключений он не годится. Apple убрала PPTP из iPhone в 2016 году, Android — начиная с версии 12. Если вам предлагают PPTP, попросите другой вариант.</p>
+<blockquote>
+<p><strong>Коротко</strong></p>
+<ul>
+<li>PPTP устарел и не защищает данные.</li>
+<li>На iPhone и новых Android его нет.</li>
+<li>Встречается в старых роутерах и у провайдеров.</li>
+<li>Замена — WireGuard, IKEv2, OpenVPN или VLESS.</li>
+</ul>
+</blockquote>
+<h2 id="chto-ne-tak-s-bezopasnostyu">Что не так с безопасностью</h2>
+<p>Обычно PPTP проверяет пароль по схеме MS-CHAPv2. В 2012 году исследователи показали, что её можно вскрыть перебором примерно за сутки. С тех пор производители советуют от PPTP отказаться.</p>
+<h2 id="gde-on-esche-vstrechaetsya">Где он ещё встречается</h2>
+<table>
+<thead>
+<tr>
+<th>Где</th>
+<th>Что делать</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Старый офисный сервер</td>
+<td>Попросить администратора перейти на другой протокол</td>
+</tr>
+<tr>
+<td>Домашний роутер</td>
+<td>Обновить прошивку, выбрать WireGuard или OpenVPN</td>
+</tr>
+<tr>
+<td>Подключение у провайдера</td>
+<td>Уточнить, есть ли вход без PPTP</td>
+</tr>
+<tr>
+<td>Windows</td>
+<td>Протокол в списке остался, но новых подключений лучше не создавать</td>
+</tr>
+</tbody>
+</table>
+<h2 id="chem-zamenit">Чем заменить</h2>
+<ul>
+<li><a href="/wireguard/">WireGuard</a> — быстрый и простой, есть во многих роутерах.</li>
+<li><a href="/openvpn/">OpenVPN</a> — работает почти везде.</li>
+<li><a href="/l2tp-ipsec/">L2TP/IPsec</a> — тоже старый, но с шифрованием IPsec.</li>
+<li><a href="/chto-takoe-vless/">VLESS</a> — современный вариант для телефонов и ПК.</li>
+</ul>
+<h2 id="esli-bez-pptp-nikak">Если без PPTP никак</h2>
+<p>Не передавайте через такое подключение пароли к сайтам без HTTPS и используйте отдельный пароль, который больше нигде не повторяется.</p>
+<p>Mamba VPN использует VLESS и подключается через приложение Happ. <a href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_pptp">Пробный период — 3 дня за 10 ₽</a>.</p>
+</div>
+    
+    <section class="faq"><h2 id="voprosy">Частые вопросы</h2>
+      <details><summary>Почему на Android нет PPTP?</summary><p>Начиная с Android 12 система не поддерживает новые подключения PPTP и L2TP. Нужен другой протокол или отдельное приложение.</p></details><details><summary>PPTP и VPN от провайдера — одно и то же?</summary><p>Некоторые провайдеры используют PPTP для входа в интернет. Это способ авторизации, а не защита ваших данных.</p></details>
+    </section>
+    
+    <aside class="promo">
+  <div class="promo__badge">выбор редакции</div>
+  <h2 class="promo__title">Mamba VPN: ключ для Happ за пару минут</h2>
+  <p>Подписка приходит в Telegram-боте @mamba_vpn_bot и добавляется в Happ одной ссылкой. VLESS Reality, 140+ серверов в 20+ странах, до 10 устройств на одну подписку.</p>
+  <ul class="promo__list">
+    <li>Пробный период — 3 дня за 10 ₽</li>
+    <li>Дальше 249 ₽ в месяц, можно отменить</li>
+    <li>Оплата: СБП, «Мир», USDT, Telegram Stars</li>
+  </ul>
+  <a class="btn btn--big" href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_pptp">Попробовать Mamba VPN — 3 дня за 10 ₽</a>
+</aside>
+
+    
+    
+    <section class="rel"><h2 class="rel__h">Читайте также</h2>
+      <div class="cards cards--2"><article class="card">
+  <div class="tags"><a href="/tema/nachinayushim/">#для начинающих</a><a href="/tema/pk/">#пк</a></div>
+  <h3><a href="/openvpn/">OpenVPN: что это, как подключиться и где взять файл .ovpn</a></h3>
+  <p>Что такое OpenVPN простыми словами, чем протокол отличается от приложения OpenVPN Connect, как добавить файл .ovpn на телефон и компьютер и что делать при ошибках.</p>
+  <div class="meta">22 декабря 2026 · 1 мин</div>
+</article>
+<article class="card">
+  <div class="tags"><a href="/tema/pk/">#пк</a><a href="/tema/nachinayushim/">#для начинающих</a></div>
+  <h3><a href="/korporativnyj-vpn/">Корпоративный VPN: Cisco, Check Point, FortiClient и другие</a></h3>
+  <p>Что такое рабочий VPN, чем Cisco Secure Client, Check Point, FortiClient и Kerio отличаются от обычного VPN, как подключиться из дома и что видит работодатель.</p>
+  <div class="meta">19 декабря 2026 · 2 мин</div>
+</article>
+<article class="card">
+  <div class="tags"><a href="/tema/nachinayushim/">#для начинающих</a><a href="/tema/pk/">#пк</a></div>
+  <h3><a href="/porty-vpn/">Порты VPN: какие используют OpenVPN, WireGuard, L2TP и VLESS</a></h3>
+  <p>Таблица портов популярных VPN-протоколов: OpenVPN, WireGuard, IKEv2, L2TP, PPTP, SSTP, VLESS. Когда нужно открывать порт на роутере, а когда ничего делать не надо.</p>
+  <div class="meta">18 декабря 2026 · 2 мин</div>
+</article>
+<article class="card">
+  <div class="tags"><a href="/tema/pk/">#пк</a><a href="/tema/nachinayushim/">#для начинающих</a></div>
+  <h3><a href="/svoj-vpn-na-vps/">Свой VPN на VPS: как сделать самому и сколько это стоит</a></h3>
+  <p>Как сделать свой VPN на арендованном VPS: выбор хостинга и страны, установка через готовые панели или Amnezia, протоколы, стоимость в месяц и минусы по сравнению с подпиской.</p>
+  <div class="meta">17 декабря 2026 · 1 мин</div>
+</article>
+</div>
+    </section>
+    
+  </article>
+  <aside class="side">
+    <div class="side__box">
+      <div class="side__k">Пробный период</div>
+      <div class="side__v">3 дня за 10 ₽</div>
+      <p>Mamba VPN: ключ для Happ приходит в Telegram-боте @mamba_vpn_bot.</p>
+      <a class="btn" href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_pptp">3 дня за 10 ₽</a>
+    </div>
+  </aside>
+</div>
+
+</main>
+<footer class="foot">
+  <div class="wrap foot__in">
+    <div>
+      <a class="logo logo--sm" href="/">впн·журнал<span>.</span></a>
+      <p>VPN, Happ и Telegram-боты простыми словами.</p>
+      <p class="muted">Сайт сотрудничает с Mamba VPN, ссылки на Mamba VPN партнёрские. Сайт не является официальным сайтом Happ, Telegram или других упомянутых сервисов. Используйте VPN в соответствии с законодательством вашей страны.</p>
+    </div>
+    <nav class="foot__nav">
+      <a href="/stati/">Все статьи</a>
+      <a href="/tema/">Темы</a>
+      <a href="/o-proekte/">О проекте</a>
+      <a href="/feed.xml">RSS</a>
+    </nav>
+  </div>
+  <div class="wrap foot__copy">© 2026 VPN Журнал</div>
+</footer>
+</body>
+</html>

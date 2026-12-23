@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Порты VPN: какие используют OpenVPN, WireGuard, L2TP и VLESS — VPN Журнал</title>
+<meta name="description" content="Таблица портов популярных VPN-протоколов: OpenVPN, WireGuard, IKEv2, L2TP, PPTP, SSTP, VLESS. Когда нужно открывать порт на роутере, а когда ничего делать не надо.">
+<link rel="canonical" href="https://vpn-zhurnal.com/porty-vpn/">
+<meta name="theme-color" content="#f7f7f5">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Порты VPN: какие используют OpenVPN, WireGuard, L2TP и VLESS">
+<meta property="og:description" content="Таблица портов популярных VPN-протоколов: OpenVPN, WireGuard, IKEv2, L2TP, PPTP, SSTP, VLESS. Когда нужно открывать порт на роутере, а когда ничего делать не надо.">
+<meta property="og:url" content="https://vpn-zhurnal.com/porty-vpn/">
+<meta property="og:locale" content="ru_RU">
+
+<link rel="alternate" type="application/rss+xml" title="VPN Журнал" href="/feed.xml">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top__in">
+    <a class="logo" href="/">впн·журнал<span>.</span></a>
+    <nav class="nav">
+      <a href="/stati/">Статьи</a>
+      <a href="/tema/">Темы</a>
+      <a href="/o-proekte/">О проекте</a>
+      <a class="nav__cta" href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_porty-vpn">3 дня за 10 ₽</a>
+    </nav>
+  </div>
+</header>
+<main>
+
+
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Порты VPN: какие используют OpenVPN, WireGuard, L2TP и VLESS","description":"Таблица портов популярных VPN-протоколов: OpenVPN, WireGuard, IKEv2, L2TP, PPTP, SSTP, VLESS. Когда нужно открывать порт на роутере, а когда ничего делать не надо.","datePublished":"2026-12-18","dateModified":"2026-12-18","inLanguage":"ru","mainEntityOfPage":"https://vpn-zhurnal.com/porty-vpn/","author":{"@type":"Organization","name":"VPN Журнал","url":"https://vpn-zhurnal.com"},"publisher":{"@type":"Organization","name":"VPN Журнал","url":"https://vpn-zhurnal.com"}}</script>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Нужно ли открывать порты, чтобы пользоваться VPN на телефоне?","acceptedAnswer":{"@type":"Answer","text":"Нет. Для исходящего подключения порты на домашнем роутере не открывают. Это нужно, только если VPN-сервер стоит у вас дома."}},{"@type":"Question","name":"Можно ли поменять порт VPN?","acceptedAnswer":{"@type":"Answer","text":"На своём сервере можно. Порт меняют в настройках сервера и клиента одновременно, иначе соединения не будет."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://vpn-zhurnal.com/"},{"@type":"ListItem","position":2,"name":"VPN для начинающих","item":"https://vpn-zhurnal.com/tema/nachinayushim/"},{"@type":"ListItem","position":3,"name":"Порты VPN: какие используют OpenVPN, WireGuard, L2TP и VLESS"}]}</script>
+<div class="wrap article-grid">
+  <article class="post">
+    <nav class="crumbs"><a href="/">Главная</a> / <a href="/tema/nachinayushim/">для начинающих</a></nav>
+    <div class="tags"><a href="/tema/nachinayushim/">#для начинающих</a><a href="/tema/pk/">#пк</a></div>
+    <h1>Порты VPN: какие используют OpenVPN, WireGuard, L2TP и VLESS</h1>
+    <div class="meta">18 декабря 2026 · 1 мин чтения</div>
+    
+    
+    <details class="toc" open><summary>Содержание</summary><ol><li><a href="#standartnye-porty">Стандартные порты</a></li><li><a href="#kogda-port-meshaet-podklyucheniyu">Когда порт мешает подключению</a></li><li><a href="#kak-proverit-port-svoego-servera">Как проверить порт своего сервера</a></li></ol></details>
+    
+    <div class="prose"><p>Порт — это номер «двери», через которую программа общается с сервером. У каждого VPN-протокола есть стандартные порты: 1194 у OpenVPN, 51820 у WireGuard, 500 и 4500 у IKEv2. Если вы просто подключаетесь к сервису, настраивать их не нужно. Знать порты полезно администраторам и владельцам своего сервера.</p>
+<blockquote>
+<p><strong>Коротко</strong></p>
+<ul>
+<li>Обычному пользователю порты открывать не нужно.</li>
+<li>Свой сервер дома требует проброса порта на роутере.</li>
+<li>Порт в клиенте и на сервере должен совпадать.</li>
+<li>UDP обычно быстрее, TCP проходит там, где UDP закрыт.</li>
+</ul>
+</blockquote>
+<h2 id="standartnye-porty">Стандартные порты</h2>
+<table>
+<thead>
+<tr>
+<th>Протокол</th>
+<th>Порт</th>
+<th>Транспорт</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>OpenVPN</td>
+<td>1194</td>
+<td>UDP, реже TCP</td>
+</tr>
+<tr>
+<td>WireGuard</td>
+<td>51820</td>
+<td>UDP</td>
+</tr>
+<tr>
+<td>IKEv2/IPsec</td>
+<td>500 и 4500</td>
+<td>UDP</td>
+</tr>
+<tr>
+<td>L2TP/IPsec</td>
+<td>1701, 500, 4500</td>
+<td>UDP</td>
+</tr>
+<tr>
+<td>PPTP</td>
+<td>1723 и протокол GRE</td>
+<td>TCP</td>
+</tr>
+<tr>
+<td>SSTP</td>
+<td>443</td>
+<td>TCP</td>
+</tr>
+<tr>
+<td>VLESS</td>
+<td>Задаёт сервер, часто 443</td>
+<td>Чаще TCP</td>
+</tr>
+</tbody>
+</table>
+<h2 id="kogda-port-meshaet-podklyucheniyu">Когда порт мешает подключению</h2>
+<ul>
+<li>Рабочая или гостиничная сеть разрешает только веб-трафик.</li>
+<li>Файрвол на компьютере не пропускает программу.</li>
+<li>На своём сервере забыли открыть порт в файрволе или в панели хостера.</li>
+</ul>
+<p>В чужой сети не пытайтесь менять её настройки: спросите администратора, какие подключения разрешены.</p>
+<h2 id="kak-proverit-port-svoego-servera">Как проверить порт своего сервера</h2>
+<ol>
+<li>Убедитесь, что служба VPN запущена.</li>
+<li>Проверьте правила файрвола и панель хостера.</li>
+<li>С Windows проверьте TCP-порт командой <code>Test-NetConnection адрес -Port 443</code> в PowerShell.</li>
+<li>Для UDP такой проверки мало: смотрите журнал VPN-сервера.</li>
+</ol>
+<p>О самих протоколах — <a href="/vpn-protokoly/">«Протоколы VPN»</a> и <a href="/pptp/">«Старый PPTP»</a>.</p>
+<p>В Mamba VPN порты уже прописаны в ссылке-подписке, вводить их вручную не требуется. <a href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_porty-vpn">3 дня за 10 ₽</a>.</p>
+</div>
+    
+    <section class="faq"><h2 id="voprosy">Частые вопросы</h2>
+      <details><summary>Нужно ли открывать порты, чтобы пользоваться VPN на телефоне?</summary><p>Нет. Для исходящего подключения порты на домашнем роутере не открывают. Это нужно, только если VPN-сервер стоит у вас дома.</p></details><details><summary>Можно ли поменять порт VPN?</summary><p>На своём сервере можно. Порт меняют в настройках сервера и клиента одновременно, иначе соединения не будет.</p></details>
+    </section>
+    
+    <aside class="promo">
+  <div class="promo__badge">выбор редакции</div>
+  <h2 class="promo__title">Mamba VPN: ключ для Happ за пару минут</h2>
+  <p>Подписка приходит в Telegram-боте @mamba_vpn_bot и добавляется в Happ одной ссылкой. VLESS Reality, 140+ серверов в 20+ странах, до 10 устройств на одну подписку.</p>
+  <ul class="promo__list">
+    <li>Пробный период — 3 дня за 10 ₽</li>
+    <li>Дальше 249 ₽ в месяц, можно отменить</li>
+    <li>Оплата: СБП, «Мир», USDT, Telegram Stars</li>
+  </ul>
+  <a class="btn btn--big" href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_porty-vpn">Попробовать Mamba VPN — 3 дня за 10 ₽</a>
+</aside>
+
+    
+    
+    <section class="rel"><h2 class="rel__h">Читайте также</h2>
+      <div class="cards cards--2"><article class="card">
+  <div class="tags"><a href="/tema/nachinayushim/">#для начинающих</a><a href="/tema/pk/">#пк</a></div>
+  <h3><a href="/openvpn/">OpenVPN: что это, как подключиться и где взять файл .ovpn</a></h3>
+  <p>Что такое OpenVPN простыми словами, чем протокол отличается от приложения OpenVPN Connect, как добавить файл .ovpn на телефон и компьютер и что делать при ошибках.</p>
+  <div class="meta">22 декабря 2026 · 1 мин</div>
+</article>
+<article class="card">
+  <div class="tags"><a href="/tema/nachinayushim/">#для начинающих</a><a href="/tema/pk/">#пк</a></div>
+  <h3><a href="/pptp/">PPTP: почему этот VPN-протокол больше не стоит использовать</a></h3>
+  <p>Что такое PPTP, почему он считается небезопасным, на каких устройствах его убрали и чем заменить, если роутер, офис или провайдер до сих пор его предлагает.</p>
+  <div class="meta">21 декабря 2026 · 1 мин</div>
+</article>
+<article class="card">
+  <div class="tags"><a href="/tema/pk/">#пк</a><a href="/tema/nachinayushim/">#для начинающих</a></div>
+  <h3><a href="/korporativnyj-vpn/">Корпоративный VPN: Cisco, Check Point, FortiClient и другие</a></h3>
+  <p>Что такое рабочий VPN, чем Cisco Secure Client, Check Point, FortiClient и Kerio отличаются от обычного VPN, как подключиться из дома и что видит работодатель.</p>
+  <div class="meta">19 декабря 2026 · 2 мин</div>
+</article>
+<article class="card">
+  <div class="tags"><a href="/tema/pk/">#пк</a><a href="/tema/nachinayushim/">#для начинающих</a></div>
+  <h3><a href="/svoj-vpn-na-vps/">Свой VPN на VPS: как сделать самому и сколько это стоит</a></h3>
+  <p>Как сделать свой VPN на арендованном VPS: выбор хостинга и страны, установка через готовые панели или Amnezia, протоколы, стоимость в месяц и минусы по сравнению с подпиской.</p>
+  <div class="meta">17 декабря 2026 · 1 мин</div>
+</article>
+</div>
+    </section>
+    
+  </article>
+  <aside class="side">
+    <div class="side__box">
+      <div class="side__k">Пробный период</div>
+      <div class="side__v">3 дня за 10 ₽</div>
+      <p>Mamba VPN: ключ для Happ приходит в Telegram-боте @mamba_vpn_bot.</p>
+      <a class="btn" href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_porty-vpn">3 дня за 10 ₽</a>
+    </div>
+  </aside>
+</div>
+
+</main>
+<footer class="foot">
+  <div class="wrap foot__in">
+    <div>
+      <a class="logo logo--sm" href="/">впн·журнал<span>.</span></a>
+      <p>VPN, Happ и Telegram-боты простыми словами.</p>
+      <p class="muted">Сайт сотрудничает с Mamba VPN, ссылки на Mamba VPN партнёрские. Сайт не является официальным сайтом Happ, Telegram или других упомянутых сервисов. Используйте VPN в соответствии с законодательством вашей страны.</p>
+    </div>
+    <nav class="foot__nav">
+      <a href="/stati/">Все статьи</a>
+      <a href="/tema/">Темы</a>
+      <a href="/o-proekte/">О проекте</a>
+      <a href="/feed.xml">RSS</a>
+    </nav>
+  </div>
+  <div class="wrap foot__copy">© 2026 VPN Журнал</div>
+</footer>
+</body>
+</html>

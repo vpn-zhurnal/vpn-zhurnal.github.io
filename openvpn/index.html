@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenVPN: что это, как подключиться и где взять файл .ovpn — VPN Журнал</title>
+<meta name="description" content="Что такое OpenVPN простыми словами, чем протокол отличается от приложения OpenVPN Connect, как добавить файл .ovpn на телефон и компьютер и что делать при ошибках.">
+<link rel="canonical" href="https://vpn-zhurnal.com/openvpn/">
+<meta name="theme-color" content="#f7f7f5">
+<meta property="og:type" content="article">
+<meta property="og:title" content="OpenVPN: что это, как подключиться и где взять файл .ovpn">
+<meta property="og:description" content="Что такое OpenVPN простыми словами, чем протокол отличается от приложения OpenVPN Connect, как добавить файл .ovpn на телефон и компьютер и что делать при ошибках.">
+<meta property="og:url" content="https://vpn-zhurnal.com/openvpn/">
+<meta property="og:locale" content="ru_RU">
+
+<link rel="alternate" type="application/rss+xml" title="VPN Журнал" href="/feed.xml">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top__in">
+    <a class="logo" href="/">впн·журнал<span>.</span></a>
+    <nav class="nav">
+      <a href="/stati/">Статьи</a>
+      <a href="/tema/">Темы</a>
+      <a href="/o-proekte/">О проекте</a>
+      <a class="nav__cta" href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_openvpn">3 дня за 10 ₽</a>
+    </nav>
+  </div>
+</header>
+<main>
+
+
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"OpenVPN: что это, как подключиться и где взять файл .ovpn","description":"Что такое OpenVPN простыми словами, чем протокол отличается от приложения OpenVPN Connect, как добавить файл .ovpn на телефон и компьютер и что делать при ошибках.","datePublished":"2026-12-22","dateModified":"2026-12-22","inLanguage":"ru","mainEntityOfPage":"https://vpn-zhurnal.com/openvpn/","author":{"@type":"Organization","name":"VPN Журнал","url":"https://vpn-zhurnal.com"},"publisher":{"@type":"Organization","name":"VPN Журнал","url":"https://vpn-zhurnal.com"}}</script>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"OpenVPN бесплатный?","acceptedAnswer":{"@type":"Answer","text":"Протокол и клиент бесплатные, код открыт. Но нужен сервер: свой, рабочий или сервис, который выдаёт файлы .ovpn."}},{"@type":"Question","name":"Где взять файл .ovpn?","acceptedAnswer":{"@type":"Answer","text":"У администратора вашей сети, в кабинете VPN-сервиса или на собственном сервере. Файлы из случайных каналов лучше не использовать."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Главная","item":"https://vpn-zhurnal.com/"},{"@type":"ListItem","position":2,"name":"VPN для начинающих","item":"https://vpn-zhurnal.com/tema/nachinayushim/"},{"@type":"ListItem","position":3,"name":"OpenVPN: что это, как подключиться и где взять файл .ovpn"}]}</script>
+<div class="wrap article-grid">
+  <article class="post">
+    <nav class="crumbs"><a href="/">Главная</a> / <a href="/tema/nachinayushim/">для начинающих</a></nav>
+    <div class="tags"><a href="/tema/nachinayushim/">#для начинающих</a><a href="/tema/pk/">#пк</a></div>
+    <h1>OpenVPN: что это, как подключиться и где взять файл .ovpn</h1>
+    <div class="meta">22 декабря 2026 · 1 мин чтения</div>
+    
+    
+    <details class="toc" open><summary>Содержание</summary><ol><li><a href="#chto-ponadobitsya">Что понадобится</a></li><li><a href="#kak-podklyuchitsya">Как подключиться</a></li><li><a href="#chastye-oshibki">Частые ошибки</a></li><li><a href="#openvpn-ili-chto-to-novee">OpenVPN или что-то новее</a></li></ol></details>
+    
+    <div class="prose"><p>OpenVPN — это протокол с открытым кодом и одноимённые программы, которые строят защищённое соединение с сервером. Само приложение доступа не даёт: в него нужно загрузить файл настроек с расширением .ovpn. Такой файл выдаёт администратор рабочей сети, VPN-сервис или ваш собственный сервер.</p>
+<blockquote>
+<p><strong>Коротко</strong></p>
+<ul>
+<li>OpenVPN — протокол, OpenVPN Connect — приложение.</li>
+<li>Без файла .ovpn приложение бесполезно.</li>
+<li>Работает на Windows, macOS, Linux, Android и iPhone.</li>
+<li>Надёжен, но обычно медленнее WireGuard.</li>
+</ul>
+</blockquote>
+<h2 id="chto-ponadobitsya">Что понадобится</h2>
+<table>
+<thead>
+<tr>
+<th>Что</th>
+<th>Зачем</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Клиент OpenVPN Connect</td>
+<td>Создаёт соединение</td>
+</tr>
+<tr>
+<td>Файл .ovpn</td>
+<td>Адрес сервера, порт, сертификаты</td>
+</tr>
+<tr>
+<td>Логин и пароль</td>
+<td>Если их требует сервер</td>
+</tr>
+</tbody>
+</table>
+<h2 id="kak-podklyuchitsya">Как подключиться</h2>
+<ol>
+<li>Установите OpenVPN Connect с официального сайта или из магазина приложений.</li>
+<li>Передайте файл .ovpn на устройство, например по почте или через облако.</li>
+<li>В приложении выберите импорт профиля и укажите файл.</li>
+<li>Введите логин и пароль, если появится запрос.</li>
+<li>Включите профиль и разрешите системе добавить VPN.</li>
+</ol>
+<h2 id="chastye-oshibki">Частые ошибки</h2>
+<ul>
+<li><strong>TLS handshake failed.</strong> Клиент не дошёл до сервера: проверьте адрес, порт и время на устройстве.</li>
+<li><strong>AUTH_FAILED.</strong> Неверный логин или пароль либо доступ отключили.</li>
+<li><strong>Подключено, но сайты не открываются.</strong> Обычно дело в DNS или маршрутах — <a href="/vpn-net-interneta/">что делать</a>.</li>
+</ul>
+<h2 id="openvpn-ili-chto-to-novee">OpenVPN или что-то новее</h2>
+<p>OpenVPN хорош для рабочих сетей и роутеров. Для телефона чаще берут более лёгкие протоколы. Сравнения есть в статьях <a href="/openvpn-ili-vless/">«OpenVPN или VLESS»</a> и <a href="/wireguard/">«WireGuard»</a>.</p>
+<p>Если файлы и сертификаты не нужны, а хочется просто подключиться, у Mamba VPN подписка добавляется в Happ одной ссылкой. <a href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_openvpn">3 дня за 10 ₽</a>, дальше 249 ₽ в месяц.</p>
+</div>
+    
+    <section class="faq"><h2 id="voprosy">Частые вопросы</h2>
+      <details><summary>OpenVPN бесплатный?</summary><p>Протокол и клиент бесплатные, код открыт. Но нужен сервер: свой, рабочий или сервис, который выдаёт файлы .ovpn.</p></details><details><summary>Где взять файл .ovpn?</summary><p>У администратора вашей сети, в кабинете VPN-сервиса или на собственном сервере. Файлы из случайных каналов лучше не использовать.</p></details>
+    </section>
+    
+    <aside class="promo">
+  <div class="promo__badge">выбор редакции</div>
+  <h2 class="promo__title">Mamba VPN: ключ для Happ за пару минут</h2>
+  <p>Подписка приходит в Telegram-боте @mamba_vpn_bot и добавляется в Happ одной ссылкой. VLESS Reality, 140+ серверов в 20+ странах, до 10 устройств на одну подписку.</p>
+  <ul class="promo__list">
+    <li>Пробный период — 3 дня за 10 ₽</li>
+    <li>Дальше 249 ₽ в месяц, можно отменить</li>
+    <li>Оплата: СБП, «Мир», USDT, Telegram Stars</li>
+  </ul>
+  <a class="btn btn--big" href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_openvpn">Попробовать Mamba VPN — 3 дня за 10 ₽</a>
+</aside>
+
+    
+    
+    <section class="rel"><h2 class="rel__h">Читайте также</h2>
+      <div class="cards cards--2"><article class="card">
+  <div class="tags"><a href="/tema/nachinayushim/">#для начинающих</a><a href="/tema/pk/">#пк</a></div>
+  <h3><a href="/pptp/">PPTP: почему этот VPN-протокол больше не стоит использовать</a></h3>
+  <p>Что такое PPTP, почему он считается небезопасным, на каких устройствах его убрали и чем заменить, если роутер, офис или провайдер до сих пор его предлагает.</p>
+  <div class="meta">21 декабря 2026 · 1 мин</div>
+</article>
+<article class="card">
+  <div class="tags"><a href="/tema/pk/">#пк</a><a href="/tema/nachinayushim/">#для начинающих</a></div>
+  <h3><a href="/korporativnyj-vpn/">Корпоративный VPN: Cisco, Check Point, FortiClient и другие</a></h3>
+  <p>Что такое рабочий VPN, чем Cisco Secure Client, Check Point, FortiClient и Kerio отличаются от обычного VPN, как подключиться из дома и что видит работодатель.</p>
+  <div class="meta">19 декабря 2026 · 2 мин</div>
+</article>
+<article class="card">
+  <div class="tags"><a href="/tema/nachinayushim/">#для начинающих</a><a href="/tema/pk/">#пк</a></div>
+  <h3><a href="/porty-vpn/">Порты VPN: какие используют OpenVPN, WireGuard, L2TP и VLESS</a></h3>
+  <p>Таблица портов популярных VPN-протоколов: OpenVPN, WireGuard, IKEv2, L2TP, PPTP, SSTP, VLESS. Когда нужно открывать порт на роутере, а когда ничего делать не надо.</p>
+  <div class="meta">18 декабря 2026 · 2 мин</div>
+</article>
+<article class="card">
+  <div class="tags"><a href="/tema/pk/">#пк</a><a href="/tema/nachinayushim/">#для начинающих</a></div>
+  <h3><a href="/svoj-vpn-na-vps/">Свой VPN на VPS: как сделать самому и сколько это стоит</a></h3>
+  <p>Как сделать свой VPN на арендованном VPS: выбор хостинга и страны, установка через готовые панели или Amnezia, протоколы, стоимость в месяц и минусы по сравнению с подпиской.</p>
+  <div class="meta">17 декабря 2026 · 1 мин</div>
+</article>
+</div>
+    </section>
+    
+  </article>
+  <aside class="side">
+    <div class="side__box">
+      <div class="side__k">Пробный период</div>
+      <div class="side__v">3 дня за 10 ₽</div>
+      <p>Mamba VPN: ключ для Happ приходит в Telegram-боте @mamba_vpn_bot.</p>
+      <a class="btn" href="https://mamba-res.com/trial?utm_source=vpn-zhurnal.com&amp;utm_medium=satellite&amp;utm_campaign=vpn-zhurnal&amp;utm_content=sat_zhurnal_gp_openvpn">3 дня за 10 ₽</a>
+    </div>
+  </aside>
+</div>
+
+</main>
+<footer class="foot">
+  <div class="wrap foot__in">
+    <div>
+      <a class="logo logo--sm" href="/">впн·журнал<span>.</span></a>
+      <p>VPN, Happ и Telegram-боты простыми словами.</p>
+      <p class="muted">Сайт сотрудничает с Mamba VPN, ссылки на Mamba VPN партнёрские. Сайт не является официальным сайтом Happ, Telegram или других упомянутых сервисов. Используйте VPN в соответствии с законодательством вашей страны.</p>
+    </div>
+    <nav class="foot__nav">
+      <a href="/stati/">Все статьи</a>
+      <a href="/tema/">Темы</a>
+      <a href="/o-proekte/">О проекте</a>
+      <a href="/feed.xml">RSS</a>
+    </nav>
+  </div>
+  <div class="wrap foot__copy">© 2026 VPN Журнал</div>
+</footer>
+</body>
+</html>
